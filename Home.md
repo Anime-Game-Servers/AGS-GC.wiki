@@ -1,3 +1,3 @@
 Welcome to the Grasscutter wiki!
 ### Overview
-* [Quest Overview](quests-overview-01)
+* [ The Outlander Who Caught the Wind (Prologue Act 1)](The-Outlander-Who-Caught-the-Wind-(Prologue-Act-1))
