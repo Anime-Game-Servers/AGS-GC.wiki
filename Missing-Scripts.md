@@ -21,9 +21,13 @@
 * IceFlowerBossBattle
 
 ### NEW_ACTIVITY_WINTER_CAMP (Shadows Amidst Snowstorms)
+* V2_3/WinterCampDevice
+* V2_3/WinterCampGacha
 * V2_3/WinterCampMimik
 * V2_3/WinterCampMimik_Watcher
 * V2_3/WinterCampMimik_Quest
+* V2_3/WinterCampParkour
+* V2_3/WinterCampSnowman
 
 ### NEW_ACTIVITY_TREASURE_MAP
 * TreasureMapEvent
@@ -32,10 +36,6 @@
 ### unordered
 * Activity_ArenaChallengeSub
 * Activity_ArenaChallengeMain
-* V2_3/WinterCampParkour
-* V2_3/WinterCampDevice
-* V2_3/WinterCampGacha
-* V2_3/WinterCampSnowman
 
 ## Scene1
 * Fishing_EventTest
