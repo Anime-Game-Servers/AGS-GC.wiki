@@ -41,22 +41,22 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 35501 : Go to Mondstadt | ❌ | ❓ | ❓ | Wait until Dvalin flies over. Use `/quest finish 36101` to progress.
 36100 : #QUEST_HIDDEN | ✔️ | ❓ | ❓ | Cutscene trigger for dvalin flying over the players head
 36101 : #QUEST_HIDDEN | ❌ | ❓ | ❓ | To progress this and 35501 use `/quest finish 36100.` 
-35502 : Advance to the heart of the forest  | ✔️ | ❓ | ❓ |  Give yourself a Teardrop Crystal using "". Use "/quest finish 35504" to continue to the cutscene. After the cutscene quest 35401 will be automatically added to the quest log and a new quest marker will appear.
+35502 : Advance to the heart of the forest | ✔️ | ❓ | ❓ | Give yourself a Teardrop Crystal using "". Use "/quest finish 35504" to continue to the cutscene. After the cutscene quest 35401 will be automatically added to the quest log and a new quest marker will appear.
 35503 : Talk to Paimon  | ⚠️ | ❓ | ❓ | The Crimson Crystal will not have spawned in the background
 35504 : Investigate what Paimon has found  | ❌ | ❓ | ❓ | Use either `/spawn 100135` to spawn the missing Crimson Crystal and interact with it or use `/give 100135` to directly give you the item to progress
 35505 : Talk to Paimon  | ⚠️ | ❓ | ❓ | The Crimson Crystal is missing in the cutscene
+  |   |   |   |  
+**m354 : Wind-Riding Knight**<br />(Teyvat Archon Quest Prologue: Act 1 - 4)<br />[625 CExp, 275AExp, 1200 Mora] | ✔️ | ❓ | ❓ | completion possible without commands, but with some bugs
+35401 : Keep heading towards Mondstadt | ✔️ | ❓ | ❓ |  2 new quest markers will appear on screen. Walking towards the closest one will trigger LUA Script error: https://i.ibb.co/ydyDz99/image.png Probably in charge of Ambers chat cutscene. Use "/quest finish 35402" to continue.
+35402 : Talk to the perky girl | ✔️ | ❓ | ❓ | you won't get amber afterwards, you can give her to you by using `/give 10000021 lv1 c0`
+35404 : Use Amber to defeat the airborne slimes | ⚠️ | ❓ | ❓ | The slime will spawn, but you will not get the tipps and you arent locked into place, so its possible to kill the slime as traveler
+35405 : #QUEST_HIDDEN | ✔️ | ❓ | ❓ | wait until the talk is finished
+35403 : Go to the location designated by Amber | ✔️ | ❓ | ❓ |
   |   |   |   |  
 
 
 todo | todo | todo | todo |  todo
 -- | -- | -- | -- | --
-Wind-Riding Knight (Teyvat Archon Quest Prologue: Act 1 - 4) |   | Walk until you see the bridge, /quest finish 35401 |   |  
-35405 : Wind-Riding Knight - Expose hidden trigger to start driving #QUEST_HIDDEN | 35404 | /quest add 35405 |   | At 25m from quest mark LUA Script error: https://i.ibb.co/NVPrLMQ/image.png Walking up to around 20m and then walking back to 25m will cause LUA Script error: https://i.ibb.co/m6PmSc0/image.png probably in charge of Ambers intro cutscene Use "/quest finish 35401" to continue.
-35401 : Wind-Riding Knight - Keep heading towards Mondstadt | 35505 | /give 10000021 lv1 c0 |   | 2 new quest markers will appear on screen. Walking towards the closest one will trigger LUA Script error: https://i.ibb.co/ydyDz99/image.png Probably in charge of Ambers chat cutscene. Use "/quest finish 35402" to continue.
-35402 : Wind-Riding Knight - Talk to the perky girl | 35401 | /quest finish 35405 then /quest finish 35404 |   | Give yourself Amber with "/give 10000021 lv1 c0". The airborne Anemo Slimes will not have spawned. So far, spawning chests doesn't work and chests that spawn after a quest completiong will also not spawn. Give yourself the chest items loot with "/give 11201 1" "/give 104012 1" "/give 104011 3" use "/quest finish 35404" to continue.
-35404 : Wind-Riding Knight - Use Amber to defeat the airborne slimes | 35402 | Go to quest marker around 100m |   | There will probably be 4 quest markers on your screen. The one that is around 100m is the correct one. Around 7-8m distance from quest marker LUA Script error: https://i.ibb.co/c237MpC/image.png which is in charge of a camera focus and a conversation with Amber. Use "/quest finish 35403" to continue. All markers should be gone from your screen. Quest 36001 will not be added automatically.
-35403 : Wind-Riding Knight - Go to the location designated by Amber | 35404 | /quest finish 35403 | 625 CExp, 275AExp, 1200 Mora |  
-  |   |   |   |  
 Going Upon the Breeze (Teyvat Archon Quest Prologue: Act 1 - 5) |   | No enemy for 36001. Just walk to the hilichurl camp and defeat them. |   |  
 36001 : Going Upon the Breeze - Defeat the nearby hilichurls | 35403 | /quest add 36004 |   | Using "/quest add 36001" causes LUA Script error: https://i.ibb.co/GWSKMN0/image.png Using "/quest finish 36001" causes LUA Script error: https://i.ibb.co/CsxtGQg/image.png Using "/quest add 36003" causes LUA Script error: https://i.ibb.co/yqhG5vL/image.png Use "/quest finish 36003" to fix softlock and move into the cutscene that should play after defeating the enemies in the hilichurl camp.
 36003 : Going Upon the Breeze - Clear out the nearby hilichurl camp | 36001 | /quest add 36005 |   | After the cutscene, quest 36004 requires talking to Amber, her model is missing, but the interaction prompt is near Paimon. If for some reason Paimon is missing, this is the position "/teleport 2221.637 224.49202 -1185.0071". Interacting with the prompt restarts the same cutscene we just saw. Since the Exquisit Chest is currently not there, use the following to give yourself the rewards "/give 102 20", "/give 201 3", "/give 305 1", "/give 60120 1", "/give 202 800" and "/give 104002 3" Using "/quest finish 36004" causes LUA Script error: https://i.ibb.co/0CjyZJH/image.png Use "/quest add 36005" to fix softlock and continue.
