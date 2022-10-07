@@ -9,42 +9,42 @@ To start/enable quests run `/quests enable` or activate questing in the server s
 
 The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fandom.com/wiki/The_Outlander_Who_Caught_the_Wind) | works<br />(bw-on) | works<br />(bw-off) | logout<br />login<br />works | Problems \ Notes
 -- | -- | -- | -- | --
-m351 : Wanderer's Trail [500 CExp, 225 AExp, 975 Mora] | ✔️ | ⚠️ | ⚠️ | completion possible without commands, but with some bugs
-35104 : Wanderer's Trail - Traveler and Paimon Intro Cutscene | ✔️ | ✔️ | ✔️ |
-35100 : Wanderer's Trail - Go to Paimon | ✔️ | ❓ | ⚠️ | If you log out and log back in, Paimon will be shown as at 0,0,0 going to the intended location where paimon should stay still works though
-35107 : Wanderer's Trail - #QUEST_HIDDEN | ✔️ | ❓ | ⚠️ | If you log out and log back in, Paimons location will be shown as 0,0,0 following the intended path still works though
-35101 : Wanderer's Trail - Follow Paimon | ✔️ | ❓ | ⚠️ | If you logout, you will be reset to quest 35100 and you will not see paimon, progression still works
-35106 : Wanderer's Trail - Unlock the Teleport Waypoint | ✔️ | ✔️ | ⚠️ | If you didn't log out, Paimong will move and the quest marker will be in the right position, if not, the quest marker remains at 0,0,0.
-35105 : Wanderer's Trail - Go to the foot of the cliff | ✔️ | ❓ | ⚠️ | If not relogging, Paimon will now be with you and move with you.
-35103 : Wanderer's Trail - [N/A] 469284815 #QUEST_HIDDEN | ✔️ | ❓ | ⚠️ |
-35102 : Wanderer's Trail - Climb to the top of the rock face | ✔️ | ❓ | ⚠️ | Quest 35200 was automatically added to the In Progress list. All quest markers are now gone from the screen.
+**m351 : Wanderer's Trail**<br />[500 CExp, 225 AExp, 975 Mora] | ✔️ | ⚠️ | ⚠️ | completion possible without commands, but with some bugs
+35104 : Traveler and Paimon Intro Cutscene | ✔️ | ✔️ | ✔️ |
+35100 : Go to Paimon | ✔️ | ❓ | ⚠️ | If you log out and log back in, Paimon will be shown as at 0,0,0 going to the intended location where paimon should stay still works though
+35107 : #QUEST_HIDDEN | ✔️ | ❓ | ⚠️ | If you log out and log back in, Paimons location will be shown as 0,0,0 following the intended path still works though
+35101 : Follow Paimon | ✔️ | ❓ | ⚠️ | If you logout, you will be reset to quest 35100 and you will not see paimon, progression still works
+35106 : Unlock the Teleport Waypoint | ✔️ | ✔️ | ⚠️ | If you didn't log out, Paimong will move and the quest marker will be in the right position, if not, the quest marker remains at 0,0,0.
+35105 : Go to the foot of the cliff | ✔️ | ❓ | ⚠️ | If not relogging, Paimon will now be with you and move with you.
+35103 : [N/A] 469284815 #QUEST_HIDDEN | ✔️ | ❓ | ⚠️ |
+35102 : Climb to the top of the rock face | ✔️ | ❓ | ⚠️ | Quest 35200 was automatically added to the In Progress list. All quest markers are now gone from the screen.
   |   |   |   |  
-m352 : Bird's Eye View (Teyvat Archon Quest Prologue: Act 1 - 1) [500 CExp, 225 AExp, 975 Mora] | ✔️ | ⚠️ | ⚠️ | completion possible without commands, but with some bugs
-35200 : Bird's Eye View - Follow the path | ✔️ | ❓ | ⚠️ | No new quest marker is automatically added. Opening the quest journal and selecting navigate will added it to the screen in the correct location. If relogged, quest marker updated in the correct location. https://i.ibb.co/cw9Qwfm/image.png
-35201 : Bird's Eye View - Go to Paimon  | ✔️ | ❓ | ⚠️ | Paimon will stay with the player. If relogged, Paimons' model will remain at 0,0,0. At 9m from marker which is supposed to start the cutscene where Paimon signals to the Statue of the Seven. TODO check
-35202 : Bird's Eye View - Talk to Paimon | ✔️ | ❓ | ⚠️ | TODO
-35203 : Bird's Eye View - Follow Paimon | ✔️ | ❓ | ⚠️ | When following the path and reaching the edge of the lake, LUA Script error on console: https://i.ibb.co/prfYC9N/image.png which is supposed to play the small cutscene focusing the Statue of the Seven that plays when using "quest finish 35203". Quest markers remain in the same positions. Reaching the island in Starfell Lake causes LUA Script error: https://i.ibb.co/nBsdD4z/image.png Using "quest finish 35204" does nothing because this statue is unlocked by default when using Grasscutter. Login out of the game in this spot will render the account useless. Infinit white screen after login back in, new account is needed.
-35204 : Bird's Eye View - Swim to the island in Starfell Lake | 35203 |   |   | Reaching the island will cause LUA Script error: https://i.ibb.co/YZV5gqJ/image.png , use "/quest add 35205" to fix the softlock from 35204 and will play the cutscene before the Traveler touches the Statue of the Seven, which is possibly the cause for the script error. After the cutscene, the camera might be very far away, just moving the camear fixes it. The ending of the cutscene should have unlocked the area of the map that is currently unlocked, which is possibly the cause for the softlock on 35204.
-35205 : Bird's Eye View - Statue of The Seven (I) unlocked | 35204 |   | 500 CExp, 225 AExp, 975 Mora |  
+**m352 : Bird's Eye View**<br />(Teyvat Archon Quest Prologue: Act 1 - 1)<br />[500 CExp, 225 AExp, 975 Mora] | ✔️ | ❓ | ⚠️ | completion possible without commands, but with some bugs
+35200 : Follow the path | ✔️ | ❓ | ⚠️ | No new quest marker is automatically added. Opening the quest journal and selecting navigate will added it to the screen in the correct location. If relogged, quest marker updated in the correct location. https://i.ibb.co/cw9Qwfm/image.png
+35201 : Go to Paimon  | ✔️ | ❓ | ⚠️ | Paimon will stay with the player. If relogged, Paimons' model will remain at 0,0,0. At 9m from marker which is supposed to start the cutscene where Paimon signals to the Statue of the Seven. TODO check
+35202 : Talk to Paimon | ✔️ | ❓ | ❌ | After logout paimon doesn't respawn, so progression via commands is needed from then on `quest finish 35202`
+35203 : Follow Paimon | ✔️ | ❓ | ❌ |  After logout it resets the user to 35202, which is broken, so a command will be needed `quest finish 35203`
+35204 : Swim to the island in Starfell Lake  | ✔️ | ❓ | ❓ | TODO check logout
+35205 : Bird's Eye View - Statue of The Seven (I) unlocked | ✔️ | ❓ | ❓ | TODO check logout
   |   |   |   |  
-Unexpected Power (Teyvat Archon Quest Prologue: Act 1 - 2) |   | /quest finish 35301 |   |  
-35301 : Unexpected Power - Talk to Paimon | 35205 | /quest add 35312/quest finish 35312 |   | Paimon has detached from the player. Quest 35301 will was not added automatically. Using "/quest finish 35205" will cause LUA Script error: https://i.ibb.co/LCSDdNt/image.png Using "/quest add 35301" will cause LUA Script error: https://i.ibb.co/2qR0Q0K/image.png. Use "/quest finish 35302" to fix softlock. A new entry should appear in quest log.
-35312 : Unexpected Power - Exit area rollback failed (Player exits area before triggering 35301, you can call add 35312 which will trigger cutscene, but you will have a UI bug) | 35205, F 35301 | /quest finish 35302 |   | It is possible that the slime were killed or died to the environment before getting here. Spawning Pyro Slimes doesn't work. ("/spawn 20011201 3 1"). Use "/quest finish 35309" to continue.
-35302 : Unexpected Power - Unleash Your Elemental Skill | 35301 | Kill Slimes |   | Holding your Elemental Skill will do nothing. Use "/quest finish 35303" to continue.
-35309 : Unexpected Power - Defeat the slimes | 35302 | /quest finish 35309 |   | Just like before, we are softlocked. Use "/quest finish 35310" to continue.
-35303 : Unexpected Power - Hold Elemental Skill | 35309 | /quest finish 35303 |   | Just like before, we are softlocked. Use "/quest finish 35304" to continue.
-35310 : Unexpected Power - Defeat the slimes | 35303 | /quest finish 35310 |   | Just like before, we are softlocked. Use "/quest finish 35311" to continue. This will automatically add quest 35501 to quest log. New quest marker will appear on screen.
-35304 : Unexpected Power - Use Elemental Burst | 35310 | /quest finish 35304 |   |  
-35311 : Unexpected Power - Defeat the slimes | 35304 | /quest finish 35311 | 20 Primo, 575 CExp, 250 AExp, 1100 Mora, 10 Sweet Madame, 10 Teyvat Fried Egg |  
+**m353 : Unexpected Power**<br />(Teyvat Archon Quest Prologue: Act 1 - 2)<br />[20 Primo, 575 CExp, 250 AExp, 1100 Mora, 10 Sweet Madame, 10 Teyvat Fried Egg] | ⚠️ | ❓ | ✔️ | completion possible without commands, but with some bugs
+35301 : Unexpected Power - Talk to Paimon | ✔️ | ❓ | ✔️ | 
+35312 : Unexpected Power - Exit area rollback failed | ✔️ | ❓ | ✔️ | Player exits area before triggering 35301, you can call add 35312 which will trigger cutscene, but you will have a UI bug
+35302 : Unexpected Power - Unleash Your Elemental Skill | ⚠️ | ❓ | ✔️ | Killing the slime before using the skill and progressing the quest will lock you in the next quest until you logout and in again to respawn the slime or force progression
+35309 : Unexpected Power - Defeat the slimes | ⚠️ | ❓ | ✔️ | If the slime was already killed, a logout and in restores the slime and resets the quest to 35302, or `/quest finish 35309` forces progression
+35303 : Unexpected Power - Hold Elemental Skill | ⚠️ | ❓ | ✔️ | Killing the slime before using the skill and progressing the quest will lock you in the next quest until you logout and in again to respawn the slime or force progression
+35310 : Unexpected Power - Defeat the slimes | ⚠️ | ❓ | ✔️ | If the slime was already killed, a logout and in restores the slime and resets the quest to 35303, or `/quest finish 35310` forces progression
+35304 : Unexpected Power - Use Elemental Burst | ⚠️ | ❓ | ✔️ | Killing the slime before using the skill and progressing the quest will lock you in the next quest until you logout and in again to respawn the slime or force progression
+35311 : Unexpected Power - Defeat the slimes | ⚠️ | ❓ | ✔️ | If the slime was already killed, a logout and in restores the slime and resets the quest to 35304. Forcing progression via `/quest finish 35310` progresses, but keeps the respawn borders active.
   |   |   |   |  
-Forest Rendezvous (Teyvat Archon Quest Prologue: Act 1 - 3) |   |   |   |  
-36100 : Cutscene Trigger - #UNKOWN |   |   |   |  
-36101 : Cutscene Trigger - Dvaling Flying over. | 36100 | Use /quest finish 36100, if it fails, use /quest add 36101. Try again /quest finish 36100. |   |  
-35501 : Forest Rendezvous - Go to Mondstadt | 35311, 36101 | Wait until Dvalin flies over. If nothing happens after 30s, use /quest add 36101 again. Use /quest finish 35501 |   | Trying to leave the lake or teleporting will send you back to the island. LUA Script error: https://i.ibb.co/8MXjbMz/image.png Use "/quest add 35502" followed by "/quest finish 35502" this will play the cutscene were you see Venti and Dvalin. You will get teleported, and a conversation will start. The Teardrop Crystal seen in the cuscene will not be there after it ends. Possibly related LUA Script error: https://i.ibb.co/0fRBhjt/image.png
-35502 : Forest Rendezvous - Advance to the heart of the forest | 35501 | /quest finish 35502 watch cutscene and finish conversation |   | Give yourself a Teardrop Crystal using "/give 100158 x1". Use "/quest finish 35504" to continue to the cutscene. After the cutscene quest 35401 will be automatically added to the quest log and a new quest marker will appear.
-35503 : Forest Rendezvous - Talk to Paimon | 35502 | walk to the marker location, /quest finish 35504 |   |  
-35504 : Forest Rendezvous - Investigate what Paimon has found | 35503 | /spawn 100135 |   |  
-35505 : Forest Rendezvous - Talk to Paimon | 35504 |   | 575 CExp, 250 AExp, 1100 Mora |  
+**m355 : Forest Rendezvous**<br />(Teyvat Archon Quest Prologue: Act 1 - 3)<br />[575 CExp, 250 AExp, 1100 Mora]| ❌ | ❓ | ❓ |  
+35501 : Go to Mondstadt | ❌ | ❓ | ❓ | Wait until Dvalin flies over. Use `/quest finish 36101` to progress. Use /quest finish 35501 |   | Trying to leave the lake or teleporting will send you back to the island. LUA Script error: https://i.ibb.co/8MXjbMz/image.png Use "/quest add 35502" followed by "/quest finish 35502" this will play the cutscene were you see Venti and Dvalin. You will get teleported, and a conversation will start.  Possibly related LUA Script error: https://i.ibb.co/0fRBhjt/image.png
+36100 : #QUEST_HIDDEN | ✔️ | ❓ | ❓ | Cutscene trigger for dvalin flying over the players head
+36101 : #QUEST_HIDDEN | ❌ | ❓ | ❓ | To progress this and 35501 use `/quest finish 36100.` 
+35502 : Advance to the heart of the forest  | ✔️ | ❓ | ❓ |  Give yourself a Teardrop Crystal using "". Use "/quest finish 35504" to continue to the cutscene. After the cutscene quest 35401 will be automatically added to the quest log and a new quest marker will appear.
+35503 : Talk to Paimon  | ⚠️ | ❓ | ❓ | The Crimson Crystal will not have spawned in the background
+35504 : Investigate what Paimon has found  | ❌ | ❓ | ❓ | Use either `/spawn 100135` to spawn the missing Crimson Crystal and interact with it or use `/give 100135` to directly give you the item to progress
+35505 : Talk to Paimon  | ⚠️ | ❓ | ❓ | The Crimson Crystal is missing in the cutscene
   |   |   |   |  
 Wind-Riding Knight (Teyvat Archon Quest Prologue: Act 1 - 4) |   | Walk until you see the bridge, /quest finish 35401 |   |  
 35405 : Wind-Riding Knight - Expose hidden trigger to start driving #QUEST_HIDDEN | 35404 | /quest add 35405 |   | At 25m from quest mark LUA Script error: https://i.ibb.co/NVPrLMQ/image.png Walking up to around 20m and then walking back to 25m will cause LUA Script error: https://i.ibb.co/m6PmSc0/image.png probably in charge of Ambers intro cutscene Use "/quest finish 35401" to continue.
