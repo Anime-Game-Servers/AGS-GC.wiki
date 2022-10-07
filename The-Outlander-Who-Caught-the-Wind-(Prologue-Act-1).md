@@ -46,6 +46,10 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 35504 : Investigate what Paimon has found  | ❌ | ❓ | ❓ | Use either `/spawn 100135` to spawn the missing Crimson Crystal and interact with it or use `/give 100135` to directly give you the item to progress
 35505 : Talk to Paimon  | ⚠️ | ❓ | ❓ | The Crimson Crystal is missing in the cutscene
   |   |   |   |  
+
+
+todo | todo | todo | todo |  todo
+-- | -- | -- | -- | --
 Wind-Riding Knight (Teyvat Archon Quest Prologue: Act 1 - 4) |   | Walk until you see the bridge, /quest finish 35401 |   |  
 35405 : Wind-Riding Knight - Expose hidden trigger to start driving #QUEST_HIDDEN | 35404 | /quest add 35405 |   | At 25m from quest mark LUA Script error: https://i.ibb.co/NVPrLMQ/image.png Walking up to around 20m and then walking back to 25m will cause LUA Script error: https://i.ibb.co/m6PmSc0/image.png probably in charge of Ambers intro cutscene Use "/quest finish 35401" to continue.
 35401 : Wind-Riding Knight - Keep heading towards Mondstadt | 35505 | /give 10000021 lv1 c0 |   | 2 new quest markers will appear on screen. Walking towards the closest one will trigger LUA Script error: https://i.ibb.co/ydyDz99/image.png Probably in charge of Ambers chat cutscene. Use "/quest finish 35402" to continue.
