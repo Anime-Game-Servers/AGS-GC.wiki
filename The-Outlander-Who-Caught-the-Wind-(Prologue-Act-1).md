@@ -7,7 +7,7 @@ To start/enable quests run `/quests enable` or activate questing in the server s
 * bw = scripts in bigworld server config
 * m = main quest
 
-The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fandom.com/wiki/The_Outlander_Who_Caught_the_Wind) | works (bw-on) | works (bw-off) | logout -> login works | Problems \ Notes
+The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fandom.com/wiki/The_Outlander_Who_Caught_the_Wind) | works<br />(bw-on) | works<br />(bw-off) | logout<br />login<br />works | Problems \ Notes
 -- | -- | -- | -- | --
 m351 : Wanderer's Trail [500 CExp, 225 AExp, 975 Mora] | ✔️ | ⚠️ | ⚠️ | completion possible without commands, but with some bugs
 35104 : Wanderer's Trail - Traveler and Paimon Intro Cutscene | ✔️ | ✔️ | ✔️ |
