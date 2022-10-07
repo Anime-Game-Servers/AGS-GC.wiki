@@ -1,22 +1,29 @@
+To start/enable quests run `/quests enable` or activate questing in the server settings
 
-The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fandom.com/wiki/The_Outlander_Who_Caught_the_Wind) | Pre Requisit | How To Progress | Rewards | Problems \ Notes
+* ✔️ works
+* ⚠️ progression possible but bugs happen, see note
+* ❌ no natural progression possible, see notes
+* ❓ unknown 
+* bw = scripts in bigworld server config
+* m = main quest
+
+The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fandom.com/wiki/The_Outlander_Who_Caught_the_Wind) | works (bw-on) | works (bw-off) | logout -> login works | Problems \ Notes
 -- | -- | -- | -- | --
-Wanderer's Trail (Intro / Tutorial) |   | Start intro cutscene with /quest add 35104 |   |  
-35104 : Wanderer's Trail - Traveler and Paimon Intro Cutscene |   | /quest finish 35100 |   | Use "/quest add 35104" to start. LUA Script error after approaching Paimon. https://i.ibb.co/18hQr55/image.png
-35100 : Wanderer's Trail - Go to Paimon | 35104 | Follow Paimong, then use /quest finish 35101 |   | Using "/quest finish 35100" will make Paimon appear near the Waypoint. If you log out and log back in, Paimon will be at 0,0,0. LUA Script error after using "quest finish 35100", but it does update to 35101. https://i.ibb.co/SQ0f5jR/image.png
-35107 : Wanderer's Trail - #QUEST_HIDDEN | 35100 | Interact with the Waypoint |   | LUA Script error after using "quest finish 35101". Marker does move above waypoint, but one marker still remains near 0,0,0. https://i.ibb.co/SJbD2qh/image.png InGame: https://i.ibb.co/PjRY7nP/image.png
-35101 : Wanderer's Trail - Follow Paimon | 35100 | Follow Paimon, then use /quest finish 35105 |   | Interacting with the Waypoint works as expected, quest updates to 35105. If you didn't log out, Paimong will move and the quest mareker will be in the right position, if not, the quest marker remains at 0,0,0.
-35106 : Wanderer's Trail - Unlock the Teleport Waypoint | 35101 | Climb up the cliff then use /quest finish 35102 | 5 Primo, 10 AExp | LUA Script error after reaching the foot of the cliff and climbing it. https://i.ibb.co/NFtd5xw/image.png .
-35105 : Wanderer's Trail - Go to the foot of the cliff | 35106 |   |   | No LUA Script error after using  "quest finish 35105". A new quest marker did appear near the cliff. If not relogging, Paimon will now be with you and move with you.
-35103 : Wanderer's Trail - [N/A] 469284815 #QUEST_HIDDEN | 35106, 35105 |   |   | When you climb the cliff, there is a new LUA Script error: https://i.ibb.co/1fWQwKh/image.png
-35102 : Wanderer's Trail - Climb to the top of the rock face | 35103, 35105 |   | 500 CExp, 225 AExp, 975 Mora | No LUA Script error after using "quest finish 35102". Quest 35200 was automatically added to the In Progress list. All quest markers are now gone from the screen.
+m351 : Wanderer's Trail [500 CExp, 225 AExp, 975 Mora] | ✔️ | ⚠️ | ⚠️ | completion possible without commands, but with some bugs
+35104 : Wanderer's Trail - Traveler and Paimon Intro Cutscene | ✔️ | ✔️ | ✔️ |
+35100 : Wanderer's Trail - Go to Paimon | ✔️ | ❓ | ⚠️ | If you log out and log back in, Paimon will be shown as at 0,0,0 going to the intended location where paimon should stay still works though
+35107 : Wanderer's Trail - #QUEST_HIDDEN | ✔️ | ❓ | ⚠️ | If you log out and log back in, Paimons location will be shown as 0,0,0 following the intended path still works though
+35101 : Wanderer's Trail - Follow Paimon | ✔️ | ❓ | ⚠️ | If you logout, you will be reset to quest 35100 and you will not see paimon, progression still works
+35106 : Wanderer's Trail - Unlock the Teleport Waypoint | ✔️ | ✔️ | ⚠️ | If you didn't log out, Paimong will move and the quest marker will be in the right position, if not, the quest marker remains at 0,0,0.
+35105 : Wanderer's Trail - Go to the foot of the cliff | ✔️ | ❓ | ⚠️ | If not relogging, Paimon will now be with you and move with you.
+35103 : Wanderer's Trail - [N/A] 469284815 #QUEST_HIDDEN | ✔️ | ❓ | ⚠️ |
+35102 : Wanderer's Trail - Climb to the top of the rock face | ✔️ | ❓ | ⚠️ | Quest 35200 was automatically added to the In Progress list. All quest markers are now gone from the screen.
   |   |   |   |  
-Bird's Eye View (Teyvat Archon Quest Prologue: Act 1 - 1) |   | Move forward, at 60m from marker, use /quest finish 35200 |   |  
-35200 : Bird's Eye View - Follow the path | 35102 | /quest finish 35201 |   | No new quest marker is automatically added. Opening the quest journal and selecting navigate will added it to the screen in the correct location. At arrond 35m from location LUA Script error appears on console. https://i.ibb.co/sRWB3bf/image.png which is probably Paimon flying away to the edge of the cliff. No LUA Script error after using "quest finish 35200". If relogged, quest marker updated in the correct location. https://i.ibb.co/cw9Qwfm/image.png
-35201 : Bird's Eye View - Go to Paimon | 35200 | /quest finish 35202 |   | Paimon will stay with the player. If relogged, Paimons' model will remain at 0,0,0. LUA Script error on console: https://i.ibb.co/rbWH526/image.png At 9m from marker LUA Script error on console: https://i.ibb.co/VBJZ0bZ/image.png which is supposed to start the cutscene where Paimon signals to the Statue of the Seven. Using "quest finish 35201" updates quest to 35202.
-35216 : Bird's Eye View - QUEST_CONTENT_COMPLETE_TALK #QUEST_NONE_EXISTANT |   | /quest finish 35203 |   | Still no Paimon model, so no interaction is possible. A new quest marker is at around 0,0,0 , probably Paimon. Using "quest finish 35202" updates quest to 35203.
-35202 : Bird's Eye View - Talk to Paimon | 35201 | /quest finish 35204 |   | A new quest marker appears back in the path you just came from. One quest marker remains near the edge of the cliff, because Paimon is not there. Using "quest finish 35203" updates the quest to 35204.
-35203 : Bird's Eye View - Follow Paimon | 35202 | /quest add 35205 and watch cutscenes. |   | When following the path and reaching the edge of the lake, LUA Script error on console: https://i.ibb.co/prfYC9N/image.png which is supposed to play the small cutscene focusing the Statue of the Seven that plays when using "quest finish 35203". Quest markers remain in the same positions. Reaching the island in Starfell Lake causes LUA Script error: https://i.ibb.co/nBsdD4z/image.png Using "quest finish 35204" does nothing because this statue is unlocked by default when using Grasscutter. Login out of the game in this spot will render the account useless. Infinit white screen after login back in, new account is needed.
+m352 : Bird's Eye View (Teyvat Archon Quest Prologue: Act 1 - 1) [500 CExp, 225 AExp, 975 Mora] | ✔️ | ⚠️ | ⚠️ | completion possible without commands, but with some bugs
+35200 : Bird's Eye View - Follow the path | ✔️ | ❓ | ⚠️ | No new quest marker is automatically added. Opening the quest journal and selecting navigate will added it to the screen in the correct location. If relogged, quest marker updated in the correct location. https://i.ibb.co/cw9Qwfm/image.png
+35201 : Bird's Eye View - Go to Paimon  | ✔️ | ❓ | ⚠️ | Paimon will stay with the player. If relogged, Paimons' model will remain at 0,0,0. At 9m from marker which is supposed to start the cutscene where Paimon signals to the Statue of the Seven. TODO check
+35202 : Bird's Eye View - Talk to Paimon | ✔️ | ❓ | ⚠️ | TODO
+35203 : Bird's Eye View - Follow Paimon | ✔️ | ❓ | ⚠️ | When following the path and reaching the edge of the lake, LUA Script error on console: https://i.ibb.co/prfYC9N/image.png which is supposed to play the small cutscene focusing the Statue of the Seven that plays when using "quest finish 35203". Quest markers remain in the same positions. Reaching the island in Starfell Lake causes LUA Script error: https://i.ibb.co/nBsdD4z/image.png Using "quest finish 35204" does nothing because this statue is unlocked by default when using Grasscutter. Login out of the game in this spot will render the account useless. Infinit white screen after login back in, new account is needed.
 35204 : Bird's Eye View - Swim to the island in Starfell Lake | 35203 |   |   | Reaching the island will cause LUA Script error: https://i.ibb.co/YZV5gqJ/image.png , use "/quest add 35205" to fix the softlock from 35204 and will play the cutscene before the Traveler touches the Statue of the Seven, which is possibly the cause for the script error. After the cutscene, the camera might be very far away, just moving the camear fixes it. The ending of the cutscene should have unlocked the area of the map that is currently unlocked, which is possibly the cause for the softlock on 35204.
 35205 : Bird's Eye View - Statue of The Seven (I) unlocked | 35204 |   | 500 CExp, 225 AExp, 975 Mora |  
   |   |   |   |  
