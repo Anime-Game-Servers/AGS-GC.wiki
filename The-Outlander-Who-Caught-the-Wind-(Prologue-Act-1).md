@@ -53,16 +53,15 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 35405 : #QUEST_HIDDEN | ✔️ | ❓ | ❓ | wait until the talk is finished
 35403 : Go to the location designated by Amber | ✔️ | ❓ | ❓ |
   |   |   |   |  
-
+**m360 : Going Upon the Breeze**<br />(Teyvat Archon Quest Prologue: Act 1 - 5)<br />[20 Primo, 972 CExp, 275 AExp, 1800 Mora, 8 EnOre, 1 Recurve Bow] | ✔️ | ❓ | ❓ | completion possible without commands, but with some bugs
+36001 : Defeat the nearby hilichurls | ✔️ | ❓ | ✔️ |
+36003 : Clear out the nearby hilichurl camp | ✔️ | ❌ | ❓ | There are more hillichurls then there should be, if bw script are disabled, changing the chest to open will break the script and hinder progress
+36004 : Talk to Amber  | ✔️ | ❓ | ❓ | 
+36005 : Keep heading towards Mondstadt  | ✔️ | ❓ | ❓ | 
+  |   |   |   |  
 
 todo | todo | todo | todo |  todo
 -- | -- | -- | -- | --
-Going Upon the Breeze (Teyvat Archon Quest Prologue: Act 1 - 5) |   | No enemy for 36001. Just walk to the hilichurl camp and defeat them. |   |  
-36001 : Going Upon the Breeze - Defeat the nearby hilichurls | 35403 | /quest add 36004 |   | Using "/quest add 36001" causes LUA Script error: https://i.ibb.co/GWSKMN0/image.png Using "/quest finish 36001" causes LUA Script error: https://i.ibb.co/CsxtGQg/image.png Using "/quest add 36003" causes LUA Script error: https://i.ibb.co/yqhG5vL/image.png Use "/quest finish 36003" to fix softlock and move into the cutscene that should play after defeating the enemies in the hilichurl camp.
-36003 : Going Upon the Breeze - Clear out the nearby hilichurl camp | 36001 | /quest add 36005 |   | After the cutscene, quest 36004 requires talking to Amber, her model is missing, but the interaction prompt is near Paimon. If for some reason Paimon is missing, this is the position "/teleport 2221.637 224.49202 -1185.0071". Interacting with the prompt restarts the same cutscene we just saw. Since the Exquisit Chest is currently not there, use the following to give yourself the rewards "/give 102 20", "/give 201 3", "/give 305 1", "/give 60120 1", "/give 202 800" and "/give 104002 3" Using "/quest finish 36004" causes LUA Script error: https://i.ibb.co/0CjyZJH/image.png Use "/quest add 36005" to fix softlock and continue.
-36004 : Going Upon the Breeze - Talk to Amber | 36003 | Go to Mondstadts entrance then use /quest finish 36005 |   | Reaching the quest marker will cause multiple LUA Script errors: https://i.ibb.co/Yjk3wP1/image.png Use "/quest finish 36005" to continue. This will start the cutscene. After that you will be in a conversation with Amber. This cutscene means that quest 35601 has been added to the quest log.
-36005 : Going Upon the Breeze - Keep heading towards Mondstadt | 36004 |   | 20 Primo, 972 CExp, 275 AExp, 1800 Mora, 8 EnOre, 1 Recurve Bow |  
-  |   |   |   |  
 City of Freedom (Teyvat Archon Quest Prologue: Act 1 - 6) |   |   |   | You will start in the conversation that starts automatically from the ending of the previous quest. Finish it to continue.
 35601 : City of Freedom - Talk to Amber | 36005 | Watch cutscene and the finish Ambers conversation. |   | Reaching the quest marker will cause LUA Script error: https://i.ibb.co/0tLzgLz/image.png Use "/quest finish 35603" to continue.
 35602 : City of Freedom - [CHS] - (test)跟随安柏#QUEST_HIDDEN (Ambers conversation trigger) | 35601 | Go to the marker location, /quest finish 35603 |   | There will be no Amber to talk to, for now. Use "/quest finish 35604" to continue.
