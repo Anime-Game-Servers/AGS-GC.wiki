@@ -37,8 +37,8 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 35304 : Unexpected Power - Use Elemental Burst | ⚠️ | ❓ | ✔️ | Killing the slime before using the skill and progressing the quest will lock you in the next quest until you logout and in again to respawn the slime or force progression
 35311 : Unexpected Power - Defeat the slimes | ⚠️ | ❓ | ✔️ | If the slime was already killed, a logout and in restores the slime and resets the quest to 35304. Forcing progression via `/quest finish 35310` progresses, but keeps the respawn borders active.
   |   |   |   |  
-**m355 : Forest Rendezvous**<br />(Teyvat Archon Quest Prologue: Act 1 - 3)<br />[575 CExp, 250 AExp, 1100 Mora]| ❌ | ❓ | ❓ |  
-35501 : Go to Mondstadt | ❌ | ❓ | ❓ | Wait until Dvalin flies over. Use `/quest finish 36101` to progress. Use /quest finish 35501 |   | Trying to leave the lake or teleporting will send you back to the island. LUA Script error: https://i.ibb.co/8MXjbMz/image.png Use "/quest add 35502" followed by "/quest finish 35502" this will play the cutscene were you see Venti and Dvalin. You will get teleported, and a conversation will start.  Possibly related LUA Script error: https://i.ibb.co/0fRBhjt/image.png
+**m355 : Forest Rendezvous**<br />(Teyvat Archon Quest Prologue: Act 1 - 3)<br />[575 CExp, 250 AExp, 1100 Mora]| ❌ | ❓ | ❓ | natural progression possible with the exception of two needed commands and some bugs
+35501 : Go to Mondstadt | ❌ | ❓ | ❓ | Wait until Dvalin flies over. Use `/quest finish 36101` to progress.
 36100 : #QUEST_HIDDEN | ✔️ | ❓ | ❓ | Cutscene trigger for dvalin flying over the players head
 36101 : #QUEST_HIDDEN | ❌ | ❓ | ❓ | To progress this and 35501 use `/quest finish 36100.` 
 35502 : Advance to the heart of the forest  | ✔️ | ❓ | ❓ |  Give yourself a Teardrop Crystal using "". Use "/quest finish 35504" to continue to the cutscene. After the cutscene quest 35401 will be automatically added to the quest log and a new quest marker will appear.
