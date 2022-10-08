@@ -55,21 +55,21 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
   |   |   |   |  
 **m360 : Going Upon the Breeze**<br />(Teyvat Archon Quest Prologue: Act 1 - 5)<br />[20 Primo, 972 CExp, 275 AExp, 1800 Mora, 8 EnOre, 1 Recurve Bow] | ✔️ | ❓ | ❓ | completion possible without commands, but with some bugs
 36001 : Defeat the nearby hilichurls | ✔️ | ❓ | ✔️ |
-36003 : Clear out the nearby hilichurl camp | ✔️ | ❌ | ❓ | There are more hillichurls then there should be, if bw script are disabled, changing the chest to open will break the script and hinder progress
+36003 : Clear out the nearby hilichurl camp | ✔️ | ❌ | ✔️ | There are more hillichurls then there should be, if bw script are disabled, changing the chest to open will break the script and hinder progress
 36004 : Talk to Amber  | ✔️ | ❓ | ❓ | 
 36005 : Keep heading towards Mondstadt  | ✔️ | ❓ | ❓ | 
+  |   |   |   |  
+**m356 : City of Freedom**<br />(Teyvat Archon Quest Prologue: Act 1 - 6)<br />[850 CExp, 250 AExp, 1625 Mora, 7 EnOre] | ✔️ | ❓ | ❓ | completion possible without commands, but with some bugs
+35601 : Talk to Amber  | ✔️ | ❓ | ⚠️ | Amber will be at the wrong place if you logout and back in during the talk
+35602 : [CHS] - (test)跟随安柏#QUEST_HIDDEN | ⚠️ | ❓ | ⚠️ | softlock during showing of tipps possible
+35603 : Go to the location designated by Amber | ✔️ | ❓ | ⚠️ | 
+35604 : Talk to Amber | ✔️ | ❓ | ⚠️ | 
+35605 : [CHS] - (test)开始飞行教学#QUEST_HIDDEN | ✔️ | ❓ | ⚠️ | The gliding guide works, just follow through until you reach the quest marker location, or TP to the waypoint down below, Amber will be there waiting.
+35606 : Meet Amber at the fountain plaza | ✔️ | ❓ | ⚠️ |
   |   |   |   |  
 
 todo | todo | todo | todo |  todo
 -- | -- | -- | -- | --
-City of Freedom (Teyvat Archon Quest Prologue: Act 1 - 6) |   |   |   | You will start in the conversation that starts automatically from the ending of the previous quest. Finish it to continue.
-35601 : City of Freedom - Talk to Amber | 36005 | Watch cutscene and the finish Ambers conversation. |   | Reaching the quest marker will cause LUA Script error: https://i.ibb.co/0tLzgLz/image.png Use "/quest finish 35603" to continue.
-35602 : City of Freedom - [CHS] - (test)跟随安柏#QUEST_HIDDEN (Ambers conversation trigger) | 35601 | Go to the marker location, /quest finish 35603 |   | There will be no Amber to talk to, for now. Use "/quest finish 35604" to continue.
-35603 : City of Freedom - Go to the location designated by Amber | 35601 | /quest add 35602, then finish conversation with Amber |   | The gluiding guide works, just follow through until you reach the quest marker location, or TP to the waypoint down below, Amber will be there waiting. Walking near Amber will trigger LUA Script error: https://i.ibb.co/WyMjfTs/image.png Talking to Amber will trigger the cutscene from quest 35604 and will TP you back up top. Just use "/quest finish 35606" to continue instead. This will start the Dvaling cutscene.
-35604 : City of Freedom - Talk to Amber | 35603 | Glide down and stand next to Amber, /quest finish 35606 |   |  
-35605 : City of Freedom - [CHS] - (test)开始飞行教学#QUEST_HIDDEN | 35604 |   |   |  
-35606 : City of Freedom - Meet Amber at the fountain plaza | 35605 |   | 850 CExp, 250 AExp, 1625 Mora, 7 EnOre |  
-  |   |   |   |  
 Dragon Storm (Teyvat Archon Quest Prologue: Act 1 - 7) |   | Watch the cutscene and then wait to be airborne |   |  
 35721 : Dragon Storm - Dvalin's Assault #QUEST_HIDDEN (This is usually auto triggered when finishing 35606. Only use if it failed to auto start) | 35606 | Use /killall to kill Dvalin |   | If it didn't auto start, use "/quest add 35721" to start Dragon Storm questline. Cutscene will play. Server console error when doing this: https://i.ibb.co/YTbbG3K/image.png
 35722 : Dragon Storm - Fend off Stormterror | 35721 | /quest finish 35722 |   | After being teleported to Dungeon 2004, you will be thrown inmediately into the Dvaling airborne fight. The fight doesn't work, so just use "/killall" this will trigger Ventis dialog.
