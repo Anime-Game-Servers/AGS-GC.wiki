@@ -115,7 +115,7 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 30807 : [CHS] - (test)到教学点1#QUEST_HIDDEN | ✔️ | ✔️ | ✔️ | 
 30812 : [CHS] - (test)到教学点#QUEST_HIDDEN | ❌ [#7](https://github.com/Hartie95/Grasscutter/issues/7) [#5](https://github.com/Hartie95/Grasscutter/issues/5) | ❌ | ✔️ | electro monuments arent working, so use `/entity 1006 state201` to force open the door
 30809 : [CHS] - (test)到教学点3#QUEST_HIDDEN | ✔️ | ✔️ | ✔️ | 
-30808 : [CHS] - (test)到教学点2#QUEST_HIDDEN  | ❌ | ❌ | ✔️ | door wont open and platforms wont move, so use `/tp 531 -7 194` to skip it
+30808 : [CHS] - (test)到教学点2#QUEST_HIDDEN  | ❌  [#6](https://github.com/Hartie95/Grasscutter/issues/6) | ❌ | ✔️ | door wont open and platforms wont move, so use `/tp 531 -7 194` to skip it
 30811 : [CHS] - (test)地城失败#QUEST_HIDDEN (fail dungeon fallback) | ✔️ | ✔️ | ✔️ | 
 30803 : Explore the temple's depths | ✔️ | ✔️ | ✔️ | 
 30814 : Talk to Lisa | ✔️ | ✔️ | ✔️ | 
