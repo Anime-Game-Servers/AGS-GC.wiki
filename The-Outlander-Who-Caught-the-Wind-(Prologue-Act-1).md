@@ -109,15 +109,15 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
   |   |   |   |  
 **m308 : Sparks Amongst the Pages**<br />(Teyvat Archon Quest Prologue: Act 1 - 9.3)<br />[20 Primo, 1550 CExp, 275 AExp, 3000 Mora, 3 FineEnOre, 1 Otherworldly Story, Lisa lv1 c0] | ❌ | ❌ | ✔️ | completion possible with a few commands
 30800 : Meet Lisa at the temple  | ✔️ | ❓ | ✔️ | 
-30801 : Talk to Lisa  | ✔️ | ❓ | ✔️ | /dungeon 1003 to teleport inside the domain. Then use /quest finish 30802 if it didn't auto complete |   | After fighting the hilichurls and the Hydro Slime, there should be a trigger that opens the door and spawns the moving platforms. This doesn't work so just /teleport 532.80914 -7.784603 198.70395 20011 or /quest finish 30803
+30801 : Talk to Lisa  | ✔️ | ❓ | ✔️ | 
 30802 : Enter the temple | ❌ | ❌ | ✔️ | use `/dungeon 1003` to enter lisas dungeon
 Walk forward and talk with Lisa. Continue through the domain normally. |   |  
 30810 : Talk to Lisa  | ⚠️ | ⚠️ | ✔️ | no trial lisa
-30807 : [CHS] - (test)到教学点1#QUEST_HIDDEN | ❌ | ❌ | ✔️ | the electro monuments aren't working so use `/teleport 406.40826 -22.08467 84.990875` to skip it
-30808 : [CHS] - (test)到教学点2#QUEST_HIDDEN  | ❓ | ❓ | ❓ | Fight the Hydro Slime and other and then choose:- Move forward with /teleport 532.80914 -7.784603 198.70395 20011- Finish domain with /quest finish 30803
-30809 : [CHS] - (test)到教学点3#QUEST_HIDDEN | ❓ | ❓ | ❓ |  If you continued, walk forward to the Dragons Breath and detroy it then use /quest finish 30803
-30812 : [CHS] - (test)到教学点#QUEST_HIDDEN | ❓ | ❓ | ❓ | Leave the domain with /teleport 1660.5924 258.20935 -1431.3524 3 and then use /quest finish 30804
-30811 : [CHS] - (test)地城失败#QUEST_HIDDEN (Seems to be in case the dungeon is failed) | ❓ | ❓ | ❓ | 
-30803 : Explore the temple's depths | ❓ | ❓ | ❓ | 
-30814 : Talk to Lisa | ❓ | ❓ | ❓ | 
-30804 : Leave Domain | ❓ | ❓ | ❓ | 
+30807 : [CHS] - (test)到教学点1#QUEST_HIDDEN | ✔️ | ✔️ | ✔️ | 
+30812 : [CHS] - (test)到教学点#QUEST_HIDDEN | ❌ | ❌ | ✔️ | electro monuments arent working, so use `/entity 1006 state201` to force open the door
+30809 : [CHS] - (test)到教学点3#QUEST_HIDDEN | ✔️ | ✔️ | ✔️ | 
+30808 : [CHS] - (test)到教学点2#QUEST_HIDDEN  | ❌ | ❌ | ✔️ | door wont open and platforms wont move, so use `/tp 531 -7 194` to skip it
+30811 : [CHS] - (test)地城失败#QUEST_HIDDEN (fail dungeon fallback) | ✔️ | ✔️ | ✔️ | 
+30803 : Explore the temple's depths | ✔️ | ✔️ | ✔️ | 
+30814 : Talk to Lisa | ✔️ | ✔️ | ✔️ | 
+30804 : Leave Domain | ✔️ | ✔️ | ✔️ | no autoprogression
