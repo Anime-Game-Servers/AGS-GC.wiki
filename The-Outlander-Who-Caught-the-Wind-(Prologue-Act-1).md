@@ -27,7 +27,7 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 35204 : Swim to the island in Starfell Lake  | ✔️ | ❓ | ✔️ |
 35205 : Bird's Eye View - Statue of The Seven (I) unlocked | ✔️ | ❓ | ✔️ | TODO check logout
   |   |   |   |  
-**m353 : Unexpected Power**<br />(Teyvat Archon Quest Prologue: Act 1 - 2)<br />[20 Primo, 575 CExp, 250 AExp, 1100 Mora, 10 Sweet Madame, 10 Teyvat Fried Egg] | ⚠️ | ❓ | ✔️ | completion possible without commands, but slime multiply every time you log out and back in
+**m353 : Unexpected Power**<br />(Teyvat Archon Quest Prologue: Act 1 - 2)<br />[20 Primo, 575 CExp, 250 AExp, 1100 Mora, 10 Sweet Madame, 10 Teyvat Fried Egg] | ⚠️ | ❓ | ✔️ | completion possible without commands, but slime multiply every time you log out and back in [#20](https://github.com/Hartie95/Grasscutter/issues/20)
 35301 : Unexpected Power - Talk to Paimon | ✔️ | ❓ | ✔️ | 
 35312 : Unexpected Power - Exit area rollback failed | ✔️ | ❓ | ✔️ | Player exits area before triggering 35301, you can call add 35312 which will trigger cutscene, but you will have a UI bug
 35302 : Unexpected Power - Unleash Your Elemental Skill | ⚠️ | ❓ | ✔️ | 
