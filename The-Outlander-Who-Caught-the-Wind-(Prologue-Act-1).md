@@ -92,7 +92,7 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 30610 : Winds of the Past - Talk to Amber | ✔️ | ❓ | ✔️ |
 30604 : Winds of the Past - Leave Domain (Will not show on HUD)| ✔️ | ❓ | ✔️ |
   |   |   |   |  
-**m306 : Crash Course**<br />(Teyvat Archon Quest Prologue: Act 1 - 9.2)<br />[20 Primo, 1550 CExp, 275 AExp, 3000 Mora, 3 FineEnOre, 1 Traveler's Handy Sword, Kaeya lv1 c0] | ✔️ | ❓ | ✔️ | completion possible
+**m307 : Crash Course**<br />(Teyvat Archon Quest Prologue: Act 1 - 9.2)<br />[20 Primo, 1550 CExp, 275 AExp, 3000 Mora, 3 FineEnOre, 1 Traveler's Handy Sword, Kaeya lv1 c0] | ❌ | ❌ | ✔️ | completion possible with one to two commands and a few smaller bugs
 30700 : Meet Kaeya at the temple | ✔️ | ❓ | ✔️ |
 30701 : Talk to Kaeya | ✔️ | ❓ | ✔️ |
 30702 : Enter the temple  | ❌ | ❌ | ✔️ |  Use `/dungeon 1` to enter the domain. Progressing through the spikes section is impossible without Kaeya. 3 options:- Move forward with /teleport 440.28906 -25.378126 207.3817 20008- Get early Kaeya with /give 10000015 lv1 c0- Finish domain with /quest finish 30703
@@ -107,19 +107,17 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 30713 : Kaeya cutscene  | ✔️ | ✔️ | ✔️ | 
 30704 : Leave Domain  | ⚠️ | ⚠️ | ✔️ | no autoleave of the domain
   |   |   |   |  
-
-todo | todo | todo | todo |  todo
--- | -- | -- | -- | --
-Sparks Amongst the Pages (Teyvat Archon Quest Prologue: Act 1 - 9.3) |   | Get close to the domain and use /quest finish 30800 |   | After talking to Lisa inside the domain, the game should add Lisa as a temporary character. Currently not possible in Grasscutter.
-30800 : Sparks Amongst the Pages - Meet Lisa at the temple | 35802 | /quest finish 30801 |   | Progressing through the Electro Totem door is impossible without Lisa, 2 options:- Move forward with /teleport 406.40826 -22.08467 84.990875 to move forward- Give yourself Lisa early with /give 10000006 lv1 c0.
-30801 : Sparks Amongst the Pages - Talk to Lisa | 30800 | Use /dungeon 1003 to teleport inside the domain. Then use /quest finish 30802 if it didn't auto complete |   | After fighting the hilichurls and the Hydro Slime, there should be a trigger that opens the door and spawns the moving platforms. This doesn't work so just /teleport 532.80914 -7.784603 198.70395 20011 or /quest finish 30803
-30802 : Sparks Amongst the Pages - Enter the temple | 30801 | Walk forward and talk with Lisa. Continue through the domain normally. |   |  
-30810 : Sparks Amongst the Pages - Talk to Lisa | 30802 | Take the windcurrent, approach the door and use /teleport 466.69324 -21.388327 68.558395 20011 |   |  
-30807 : Sparks Amongst the Pages - [CHS] - (test)到教学点1#QUEST_HIDDEN | 30802 | Continue forward. 3 options when reaching the Electro Totem:- Move forward with /teleport 406.40826 -22.08467 84.990875 to move forward- Give yourself Lisa early with /give 10000006 lv1 c0.- Finish domain with /quest finish 30803 |   |  
-30808 : Sparks Amongst the Pages - [CHS] - (test)到教学点2#QUEST_HIDDEN | 30802 | Fight the Hydro Slime and other and then choose:- Move forward with /teleport 532.80914 -7.784603 198.70395 20011- Finish domain with /quest finish 30803 |   |  
-30809 : Sparks Amongst the Pages - [CHS] - (test)到教学点3#QUEST_HIDDEN | 30802 | If you continued, walk forward to the Dragons Breath and detroy it then use /quest finish 30803 |   |  
-30812 : Sparks Amongst the Pages - [CHS] - (test)到教学点#QUEST_HIDDEN | 30802 | Leave the domain with /teleport 1660.5924 258.20935 -1431.3524 3 and then use /quest finish 30804 |   |  
-30811 : Sparks Amongst the Pages - [CHS] - (test)地城失败#QUEST_HIDDEN (Seems to be in case the dungeon is failed) | 30802 |   |   |  
-30803 : Sparks Amongst the Pages - Explore the temple's depths | 30802 |   |   |  
-30814 : Sparks Amongst the Pages - Talk to Lisa | 30803 |   |   |  
-30804 : Sparks Amongst the Pages - Leave Domain | 30803 |   | 20 Primo, 1550 CExp, 275 AExp, 3000 Mora, 3 FineEnOre, 1 Otherworldly Story, Lisa lv1 c0 |  
+**m308 : Sparks Amongst the Pages**<br />(Teyvat Archon Quest Prologue: Act 1 - 9.3)<br />[20 Primo, 1550 CExp, 275 AExp, 3000 Mora, 3 FineEnOre, 1 Otherworldly Story, Lisa lv1 c0] | ❌ | ❌ | ✔️ | completion possible with a few commands
+30800 : Meet Lisa at the temple  | ✔️ | ❓ | ✔️ | 
+30801 : Talk to Lisa  | ✔️ | ❓ | ✔️ | /dungeon 1003 to teleport inside the domain. Then use /quest finish 30802 if it didn't auto complete |   | After fighting the hilichurls and the Hydro Slime, there should be a trigger that opens the door and spawns the moving platforms. This doesn't work so just /teleport 532.80914 -7.784603 198.70395 20011 or /quest finish 30803
+30802 : Enter the temple | ❌ | ❌ | ✔️ | use `/dungeon 1003` to enter lisas dungeon
+Walk forward and talk with Lisa. Continue through the domain normally. |   |  
+30810 : Talk to Lisa  | ⚠️ | ⚠️ | ✔️ | no trial lisa
+30807 : [CHS] - (test)到教学点1#QUEST_HIDDEN | ❌ | ❌ | ✔️ | the electro monuments aren't working so use `/teleport 406.40826 -22.08467 84.990875` to skip it
+30808 : [CHS] - (test)到教学点2#QUEST_HIDDEN  | ❓ | ❓ | ❓ | Fight the Hydro Slime and other and then choose:- Move forward with /teleport 532.80914 -7.784603 198.70395 20011- Finish domain with /quest finish 30803
+30809 : [CHS] - (test)到教学点3#QUEST_HIDDEN | ❓ | ❓ | ❓ |  If you continued, walk forward to the Dragons Breath and detroy it then use /quest finish 30803
+30812 : [CHS] - (test)到教学点#QUEST_HIDDEN | ❓ | ❓ | ❓ | Leave the domain with /teleport 1660.5924 258.20935 -1431.3524 3 and then use /quest finish 30804
+30811 : [CHS] - (test)地城失败#QUEST_HIDDEN (Seems to be in case the dungeon is failed) | ❓ | ❓ | ❓ | 
+30803 : Explore the temple's depths | ❓ | ❓ | ❓ | 
+30814 : Talk to Lisa | ❓ | ❓ | ❓ | 
+30804 : Leave Domain | ❓ | ❓ | ❓ | 
