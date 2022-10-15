@@ -111,7 +111,6 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 30800 : Meet Lisa at the temple  | ✔️ | ❓ | ✔️ | 
 30801 : Talk to Lisa  | ✔️ | ❓ | ✔️ | 
 30802 : Enter the temple | ❌ | ❌ | ✔️ | use `/dungeon 1003` to enter lisas dungeon
-Walk forward and talk with Lisa. Continue through the domain normally. |   |  
 30810 : Talk to Lisa  | ⚠️ | ⚠️ | ✔️ | no trial lisa
 30807 : [CHS] - (test)到教学点1#QUEST_HIDDEN | ✔️ | ✔️ | ✔️ | 
 30812 : [CHS] - (test)到教学点#QUEST_HIDDEN | ❌ | ❌ | ✔️ | electro monuments arent working, so use `/entity 1006 state201` to force open the door
