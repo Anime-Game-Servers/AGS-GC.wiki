@@ -67,50 +67,49 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 35605 : [CHS] - (test)开始飞行教学#QUEST_HIDDEN | ✔️ | ❓ | ✔️ | 
 35606 : Meet Amber at the fountain plaza | ✔️ | ❓ | ✔️ |
   |   |   |   |  
-**m357 : Dragon Storm**<br />(Teyvat Archon Quest Prologue: Act 1 - 7)<br />[20 Primo, 1250 CExp, 275 AExp, 2400 Mora, 2 FineEnOre] | ❌ | ❓ | ⚠️ | completion only with commands possible ❌
+**m357 : Dragon Storm**<br />(Teyvat Archon Quest Prologue: Act 1 - 7)<br />[20 Primo, 1250 CExp, 275 AExp, 2400 Mora, 2 FineEnOre] | ❌ | ❓ | ✔️ | completion only with commands possible
 57213 : Dvalin's Assault #QUEST_HIDDEN | ✔️ | ❓ | ✔️ | Watch the cutscene and then wait to be airborne 
 35722 : Fend off Stormterror | ❌ | ❌ | ✔️ | To progress use `/quest finish 35722`. After being teleported to Dungeon 2004, you will be thrown inmediately into the Dvaling airborne fight. The fight doesn't work, use "/killall" if you want to hear Ventis dialog. 
 35725 : [CHS] - (test)地城内cs#QUEST_HIDDEN  | ❌ | ❌ | ✔️ | use `teleport 2310 249 -772 3 35722` to progress
 35723 : Talk to Amber | ✔️ | ❓ | ✔️ | Finish conversation with Amber and Kaeya, the go the KoF Headquarters
-35724 : Go to the Knights of Favonius Headquarters  | ✔️ | ❓ | ✔️ |  
+35724 : Go to the Knights of Favonius Headquarters | ✔️ | ❓ | ✔️ |  
   |   |   |   | 
+**m358 : Knights of Favonius**<br />(Teyvat Archon Quest Prologue: Act 1 - 8)<br />[1025 CExp, 225 AExp, 1950 Mora, 43 EnOre] | ✔️ | ❓ | ✔️ | completion possible
+35800 : #QUEST_HIDDEN  | ⚠️ | ❓ | ✔️ |  wait two day via time forward to progress
+35801 : Enter the Knights of Favonius Headquarters  | ✔️ | ❓ | ✔️ | 
+35802 : Knights of Favonius - Talk to Jean | ✔️ | ❓ | ✔️ | 
+  |   |   |   | 
+**m306 : Winds of the Past**<br />(Teyvat Archon Quest Prologue: Act 1 - 9.1)<br />[20 Primo, 1550 CExp, 275 AExp, 3000 Mora, 3 FineEnOre] | ❌ | ❌ | ✔️ | completion possible with two commands
+30600 : Meet Amber at the temple | ✔️ | ❓ | ✔️ | 
+30601 : Talk to Amber  | ✔️ | ❓ | ✔️ | 
+30602 : Enter the temple | ❌ | ❌ | ✔️ | Use /dungeon 1001 to go inside the dungeon
+30607 : [CHS] - (test)到教学点1#QUEST_HIDDEN  | ✔️ | ❓ | ✔️ | 
+30608 : [CHS] - (test)到教学点2#QUEST_HIDDEN (Tutorial on how to aim and fire using Amber)  | ✔️ | ❓ | ✔️ | 
+30609 : [CHS] - (test)到教学点3#QUEST_HIDDEN  | ✔️ | ❓ | ✔️ | 
+30612 : [CHS] - (test)到垂直风场#QUEST_HIDDEN (Tutorial on how to burn stuff with Pyro) | ✔️ | ❓ | ✔️ | 
+30611 : [CHS] - (test)地城失败#QUEST_HIDDEN (Seems to be in case the dungeon is failed) | ❌ | ❌ | ✔️ | Elemental monuments dont work, so you need to use `tp -144 15 75` to skip the air part. Walk forward and detroy the Dragon's Breath. Use /quest finish 30603 |   |  
+30603 : Explore the temple's depths  | ✔️ | ❓ | ✔️ |
+30610 : Winds of the Past - Talk to Amber | ✔️ | ❓ | ✔️ |
+30604 : Winds of the Past - Leave Domain (Will not show on HUD)| ✔️ | ❓ | ✔️ |
+  |   |   |   |  
+**m306 : Crash Course**<br />(Teyvat Archon Quest Prologue: Act 1 - 9.2)<br />[20 Primo, 1550 CExp, 275 AExp, 3000 Mora, 3 FineEnOre, 1 Traveler's Handy Sword, Kaeya lv1 c0] | ✔️ | ❓ | ✔️ | completion possible
+30700 : Meet Kaeya at the temple | ✔️ | ❓ | ✔️ |
+30701 : Talk to Kaeya | ✔️ | ❓ | ✔️ |
+30702 : Enter the temple  | ❌ | ❌ | ✔️ |  Use `/dungeon 1` to enter the domain. Progressing through the spikes section is impossible without Kaeya. 3 options:- Move forward with /teleport 440.28906 -25.378126 207.3817 20008- Get early Kaeya with /give 10000015 lv1 c0- Finish domain with /quest finish 30703
+30710 : Talk to Kaeya  | ⚠️ | ⚠️ | ✔️ | kaeya is not added as trial character
+30707 : [CHS] - (test)到教学点1#QUEST_HIDDEN | ✔️ | ✔️ | ✔️ | 
+30708 : [CHS] - (test)到教学点2#QUEST_HIDDEN (Cryo freezing tutorial) | ⚠️ | ⚠️ | ✔️ | Freezing is not working, dashing though the fire works though
+30712 : [CHS] - (test)到教学点4#QUEST_HIDDEN (Hydro Amber tutorial)  | ✔️ | ✔️ | ✔️ | 
+30711 : [CHS] - (test)地城失败#QUEST_HIDDEN (fail dungeon fallback)  | ✔️ | ✔️ | ✔️ | 
+30709 : [CHS] - (test)到教学点3#QUEST_HIDDEN  | ⚠️ | ⚠️ | ✔️ | | 30702 | Spikes are broken and will make the player stuck, afterwards only tp or leaving the dungeon helps.<br /> finish via one of those solutions:<br />Move forward with `/teleport 440 -25 198`<br />Get early Kaeya with `/give 10000015 lv1 c0`<br />Jump over the spikes with other means.  
+30703 : Explore the temple's depths  | ✔️ | ✔️ | ✔️ | destroy the Dragons Breath
+30715 : Talk to Kaeya | ✔️ | ✔️ | ✔️ | 
+30713 : Kaeya cutscene  | ✔️ | ✔️ | ✔️ | 
+30704 : Leave Domain  | ⚠️ | ⚠️ | ✔️ | no autoleave of the domain
+  |   |   |   |  
 
 todo | todo | todo | todo |  todo
 -- | -- | -- | -- | --
- 
-Knights of Favonius (Teyvat Archon Quest Prologue: Act 1 - 8) |   | /quest add 35801, then walking into KoF Headquarters |   |  
-35800 : Knights of Favonius - #QUEST_HIDDEN (Trigger for the cutscene when entering KoF Headquearters after using 35801) | 35724 | Watch cutscene and then finish the conversation. |   | After entering the KoF Headquarters, LUA Script error: https://i.ibb.co/L1FJxCy/image.png Use "/quest finish 35724" to fix the softlock, doing so trigger another set of errors in the server console: https://i.ibb.co/rvDDWQH/image.png
-35801 : Knights of Favonius - Enter the Knights of Favonius Headquarters | 35800 |   |   | For some reason 358 questline (Knights of Favonius) is stored in MongoDB after 35724 is finished. If you relog the cutscene will auto play with LUA Script error on console: https://i.ibb.co/xDyxGgY/image.png Might want to attempt "/quest add 35800" and see if it works if you don't want to relog.
-35802 : Knights of Favonius - Talk to Jean | 35801 |   | 1025 CExp, 225 AExp, 1950 Mora, 43 EnOre |  
-  |   |   |   |  
-Winds of the Past (Teyvat Archon Quest Prologue: Act 1 - 9.1) |   |   |   |  
-30600 : Winds of the Past - Meet Amber at the temple | 35802 | Walk near the domain and use /quest finish 30600 |   | Doors and interactables don't work at all.
-30601 : Winds of the Past - Talk to Amber | 30600 | /quest finish 30601 |   | There are a lot of LUA Script errors, but it has been really time consuming, so I will not continue grabbing them. They are all basically disantance or zone triggers for quest add or finish.
-30602 : Winds of the Past - Enter the temple | 30601 | Use /dungeon 1001 to go inside dungeon, then /quest finish 30602  if it didn't auto complete |   | The console doesn't work, there are 2 options:- Move forward with /teleport -39.720013 -7.9830933 97.814545 20009- Finish domain with /quest finish 30603
-30607 : Winds of the Past - [CHS] - (test)到教学点1#QUEST_HIDDEN | 30602 | The console doesn't work, there are 2 options:- Move forward with /teleport -39.720013 -7.9830933 97.814545 20009- Finish domain with /quest finish 30603 |   | After killing the 1st hilichurl, a trigger should happen that spawns another set of enemies. This doesn't happen here, so TP is the only option.
-30608 : Winds of the Past - [CHS] - (test)到教学点2#QUEST_HIDDEN (Tutorial on how to aim and fire using Amber) | 30602 | If you continued, use /quest add 30608 and /quest add 30612 to see Ambers tutorial |   |  
-30609 : Winds of the Past - [CHS] - (test)到教学点3#QUEST_HIDDEN | 30602 | Kill the hilichurl and move forward with with /teleport -105.43826 -12.477159 125.96655 20009 |   |  
-30612 : Winds of the Past - [CHS] - (test)到垂直风场#QUEST_HIDDEN (Tutorial on how to burn stuff with Pyro) | 30602 | Kill the small group of hilichurls and move forward with /teleport -146.91986 14.49692 74.76826 20009 since the Pyro Totem doesn't work. |   |  
-30611 : Winds of the Past - [CHS] - (test)地城失败#QUEST_HIDDEN (Seems to be in case the dungeon is failed) | 30602 | Walk forward and detroy the Dragon's Breath. Use /quest finish 30603 |   |  
-30603 : Winds of the Past - Explore the temple's depths | 30602 | Leave the domain with /teleport 2135.7817 207.24687 -1169.445 3 then /quest finish 30604 |   |  
-30610 : Winds of the Past - Talk to Amber | 30603 |   |   |  
-30604 : Winds of the Past - Leave Domain (Will not show on HUD) | 30603 |   | 20 Primo, 1550 CExp, 275 AExp, 3000 Mora, 3 FineEnOre |  
-  |   |   |   |  
-Crash Course (Teyvat Archon Quest Prologue: Act 1 - 9.2) |   |   |   |  
-30700 : Crash Course - Meet Kaeya at the temple | 35802 | Walk near the domain and use /quest finish 30700 |   | After talking to Kaeya inside the domain, the game should add Kaeya as a temporary character. Currently not possible in Grasscutter.
-30701 : Crash Course - Talk to Kaeya | 30700 | /quest finish 30701 |   | Sadly, the interactable doesn't work after taking the wind current, use /teleport 476.83282 -28.540524 266.0446 20008 to move forward or noClip through the door with Akebi.
-30702 : Crash Course - Enter the temple | 30701 | Use /dungeon 1 to enter the domain, then /quest finish 30702  if it didn't auto complete |   | Progressing through the spikes section is impossible without Kaeya. 3 options:- Move forward with /teleport 440.28906 -25.378126 207.3817 20008- Get early Kaeya with /give 10000015 lv1 c0- Finish domain with /quest finish 30703
-30710 : Crash Course - Talk to Kaeya | 30702 | Walk forward and talk to Kaeya |   |  
-30707 : Crash Course - [CHS] - (test)到教学点1#QUEST_HIDDEN | 30702 | Defeat the first pack of hilichurls to open the door. |   |  
-30708 : Crash Course - [CHS] - (test)到教学点2#QUEST_HIDDEN (Cryo freezing tutorial) | 30702 | Ride the wind current and the use /teleport 476.83282 -28.540524 266.0446 20008 |   |  
-30709 : Crash Course - [CHS] - (test)到教学点3#QUEST_HIDDEN | 30702 | Reach the spikes, 3 options:- Move forward with /teleport 440.28906 -25.378126 207.3817 20008- Get early Kaeya with /give 10000015 lv1 c0- Finish domain with /quest finish 30703 |   |  
-30712 : Crash Course - [CHS] - (test)到教学点4#QUEST_HIDDEN (Hydro Amber tutorial) | 30702 | Continue forward, the door should open. |   |  
-30711 : Crash Course - [CHS] - (test)地城失败#QUEST_HIDDEN (Seems to be in case the dungeon is failed) | 30702 | Destroy the Dragons Breath and use /quest finish 30703, a conversation and a cutscene will play. |   |  
-30703 : Crash Course - Explore the temple's depths | 30702 | Leave the domain with /teleport 2157.322 235.09303 -1641.8893 3 |   |  
-30715 : Crash Course - Talk to Kaeya | 30703 | If for some reason the quest is not completed after the TP, use /quest finish 30704 |   |  
-30713 : Crash Course - Kaeya cutscene | 30715 |   |   |  
-30704 : Crash Course - Leave Domain | 30713 |   | 20 Primo, 1550 CExp, 275 AExp, 3000 Mora, 3 FineEnOre, 1 Traveler's Handy Sword, Kaeya lv1 c0 |  
-  |   |   |   |  
 Sparks Amongst the Pages (Teyvat Archon Quest Prologue: Act 1 - 9.3) |   | Get close to the domain and use /quest finish 30800 |   | After talking to Lisa inside the domain, the game should add Lisa as a temporary character. Currently not possible in Grasscutter.
 30800 : Sparks Amongst the Pages - Meet Lisa at the temple | 35802 | /quest finish 30801 |   | Progressing through the Electro Totem door is impossible without Lisa, 2 options:- Move forward with /teleport 406.40826 -22.08467 84.990875 to move forward- Give yourself Lisa early with /give 10000006 lv1 c0.
 30801 : Sparks Amongst the Pages - Talk to Lisa | 30800 | Use /dungeon 1003 to teleport inside the domain. Then use /quest finish 30802 if it didn't auto complete |   | After fighting the hilichurls and the Hydro Slime, there should be a trigger that opens the door and spawns the moving platforms. This doesn't work so just /teleport 532.80914 -7.784603 198.70395 20011 or /quest finish 30803
