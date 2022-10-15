@@ -42,9 +42,9 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 36100 : #QUEST_HIDDEN | ✔️ | ❓ | ✔️ | Cutscene trigger for dvalin flying over the players head
 36101 : #QUEST_HIDDEN | ✔️ | ❓ | ✔️ | 
 35502 : Advance to the heart of the forest | ✔️ | ❓ | ✔️ |
-35503 : Talk to Paimon  | ⚠️ | ❓ | ⚠️ | The Crimson Crystal will not have spawned in the background
-35504 : Investigate what Paimon has found  | ❌ | ❓ | ⚠️ | Use either `/spawn 100135` to spawn the missing Crimson Crystal and interact with it or use `/give 100135` to directly give you the item to progress
-35505 : Talk to Paimon  | ⚠️ | ❓ | ⚠️ | The Crimson Crystal is missing in the cutscene
+35503 : Talk to Paimon  | ⚠️ [#14](https://github.com/Hartie95/Grasscutter/issues/14) | ❓ | ⚠️ | The Crimson Crystal will not have spawned in the background
+35504 : Investigate what Paimon has found  | ❌ [#14](https://github.com/Hartie95/Grasscutter/issues/14) | ❓ | ⚠️ | Use either `/spawn 100135` to spawn the missing Crimson Crystal and interact with it or use `/give 100135` to directly give you the item to progress
+35505 : Talk to Paimon  | ⚠️ [#14](https://github.com/Hartie95/Grasscutter/issues/14) | ❓ | ⚠️ | The Crimson Crystal is missing in the cutscene
   |   |   |   |  
 **m354 : Wind-Riding Knight**<br />(Teyvat Archon Quest Prologue: Act 1 - 4)<br />[625 CExp, 275AExp, 1200 Mora] | ⚠️ | ❓ | ✔️ | completion possible without commands, but with some bugs
 35401 : Keep heading towards Mondstadt | ✔️ | ❓ | ✔️ | 
@@ -55,7 +55,7 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
   |   |   |   |  
 **m360 : Going Upon the Breeze**<br />(Teyvat Archon Quest Prologue: Act 1 - 5)<br />[20 Primo, 972 CExp, 275 AExp, 1800 Mora, 8 EnOre, 1 Recurve Bow] | ✔️ | ❓ | ⚠️ | completion possible without commands, but with some smaller bugs
 36001 : Defeat the nearby hilichurls | ✔️ | ❓ | ⚠️ | goal location might be wrong after logout. Monsters might multiply after logout
-36003 : Clear out the nearby hilichurl camp | ⚠️ | ❌ | ✔️ | There are more hillichurls then there should be, if bw script are disabled, changing the chest to open will break the script and hinder progress
+36003 : Clear out the nearby hilichurl camp | ⚠️[#4](https://github.com/Hartie95/Grasscutter/issues/4) | ❌ | ✔️ | There are more hillichurls then there should be, if bw script are disabled, changing the chest to open will break the script and hinder progress
 36004 : Talk to Amber  | ✔️ | ❓ | ✔️ | 
 36005 : Keep heading towards Mondstadt  | ✔️ | ❓ | ✔️ | 
   |   |   |   |  
@@ -69,8 +69,8 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
   |   |   |   |  
 **m357 : Dragon Storm**<br />(Teyvat Archon Quest Prologue: Act 1 - 7)<br />[20 Primo, 1250 CExp, 275 AExp, 2400 Mora, 2 FineEnOre] | ❌ | ❓ | ✔️ | completion only with commands possible
 57213 : Dvalin's Assault #QUEST_HIDDEN | ✔️ | ❓ | ✔️ | Watch the cutscene and then wait to be airborne 
-35722 : Fend off Stormterror | ❌ | ❌ | ✔️ | To progress use `/quest finish 35722`. After being teleported to Dungeon 2004, you will be thrown inmediately into the Dvaling airborne fight. The fight doesn't work, use "/killall" if you want to hear Ventis dialog. 
-35725 : [CHS] - (test)地城内cs#QUEST_HIDDEN  | ❌ | ❌ | ✔️ | use `teleport 2310 249 -772 3 35722` to progress
+35722 : Fend off Stormterror | ❌ [#14](https://github.com/Hartie95/Grasscutter/issues/14) | ❌ | ✔️ | To progress use `/quest finish 35722`. After being teleported to Dungeon 2004, you will be thrown inmediately into the Dvaling airborne fight. The fight doesn't work, use "/killall" if you want to hear Ventis dialog. 
+35725 : [CHS] - (test)地城内cs#QUEST_HIDDEN  | ❌ [#14](https://github.com/Hartie95/Grasscutter/issues/14) | ❌ | ✔️ | use `teleport 2310 249 -772 3 35722` to progress
 35723 : Talk to Amber | ✔️ | ❓ | ✔️ | Finish conversation with Amber and Kaeya, the go the KoF Headquarters
 35724 : Go to the Knights of Favonius Headquarters | ✔️ | ❓ | ✔️ |  
   |   |   |   | 
@@ -82,12 +82,12 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 **m306 : Winds of the Past**<br />(Teyvat Archon Quest Prologue: Act 1 - 9.1)<br />[20 Primo, 1550 CExp, 275 AExp, 3000 Mora, 3 FineEnOre] | ❌ | ❌ | ✔️ | completion possible with two commands
 30600 : Meet Amber at the temple | ✔️ | ❓ | ✔️ | 
 30601 : Talk to Amber  | ✔️ | ❓ | ✔️ | 
-30602 : Enter the temple | ❌ | ❌ | ✔️ | Use /dungeon 1001 to go inside the dungeon
+30602 : Enter the temple | ❌ [#3](https://github.com/Hartie95/Grasscutter/issues/3) | ❌ | ✔️ | Use /dungeon 1001 to go inside the dungeon
 30607 : [CHS] - (test)到教学点1#QUEST_HIDDEN  | ✔️ | ❓ | ✔️ | 
 30608 : [CHS] - (test)到教学点2#QUEST_HIDDEN (Tutorial on how to aim and fire using Amber)  | ✔️ | ❓ | ✔️ | 
 30609 : [CHS] - (test)到教学点3#QUEST_HIDDEN  | ✔️ | ❓ | ✔️ | 
 30612 : [CHS] - (test)到垂直风场#QUEST_HIDDEN (Tutorial on how to burn stuff with Pyro) | ✔️ | ❓ | ✔️ | 
-30611 : [CHS] - (test)地城失败#QUEST_HIDDEN (Seems to be in case the dungeon is failed) | ❌ | ❌ | ✔️ | Elemental monuments dont work, so you need to use `tp -144 15 75` to skip the air part. Walk forward and detroy the Dragon's Breath. Use /quest finish 30603 |   |  
+30611 : [CHS] - (test)地城失败#QUEST_HIDDEN (Seems to be in case the dungeon is failed) | ❌ [#7](https://github.com/Hartie95/Grasscutter/issues/7) | ❌ | ✔️ | Elemental monuments dont work, so you need to use `tp -144 15 75` to skip the air part. Walk forward and detroy the Dragon's Breath
 30603 : Explore the temple's depths  | ✔️ | ❓ | ✔️ |
 30610 : Winds of the Past - Talk to Amber | ✔️ | ❓ | ✔️ |
 30604 : Winds of the Past - Leave Domain (Will not show on HUD)| ✔️ | ❓ | ✔️ |
@@ -95,8 +95,8 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 **m307 : Crash Course**<br />(Teyvat Archon Quest Prologue: Act 1 - 9.2)<br />[20 Primo, 1550 CExp, 275 AExp, 3000 Mora, 3 FineEnOre, 1 Traveler's Handy Sword, Kaeya lv1 c0] | ❌ | ❌ | ✔️ | completion possible with one to two commands and a few smaller bugs
 30700 : Meet Kaeya at the temple | ✔️ | ❓ | ✔️ |
 30701 : Talk to Kaeya | ✔️ | ❓ | ✔️ |
-30702 : Enter the temple  | ❌ | ❌ | ✔️ |  Use `/dungeon 1` to enter the domain. Progressing through the spikes section is impossible without Kaeya. 3 options:- Move forward with /teleport 440.28906 -25.378126 207.3817 20008- Get early Kaeya with /give 10000015 lv1 c0- Finish domain with /quest finish 30703
-30710 : Talk to Kaeya  | ⚠️ | ⚠️ | ✔️ | kaeya is not added as trial character
+30702 : Enter the temple  | ❌ [#3](https://github.com/Hartie95/Grasscutter/issues/3) | ❌ | ✔️ |  Use `/dungeon 1` to enter the domain. Progressing through the spikes section is impossible without Kaeya. 3 options:- Move forward with /teleport 440.28906 -25.378126 207.3817 20008- Get early Kaeya with /give 10000015 lv1 c0- Finish domain with /quest finish 30703
+30710 : Talk to Kaeya  | ⚠️  [#19](https://github.com/Hartie95/Grasscutter/issues/19) | ⚠️ | ✔️ | kaeya is not added as trial character
 30707 : [CHS] - (test)到教学点1#QUEST_HIDDEN | ✔️ | ✔️ | ✔️ | 
 30708 : [CHS] - (test)到教学点2#QUEST_HIDDEN (Cryo freezing tutorial) | ⚠️ | ⚠️ | ✔️ | Freezing is not working, dashing though the fire works though
 30712 : [CHS] - (test)到教学点4#QUEST_HIDDEN (Hydro Amber tutorial)  | ✔️ | ✔️ | ✔️ | 
@@ -110,10 +110,10 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 **m308 : Sparks Amongst the Pages**<br />(Teyvat Archon Quest Prologue: Act 1 - 9.3)<br />[20 Primo, 1550 CExp, 275 AExp, 3000 Mora, 3 FineEnOre, 1 Otherworldly Story, Lisa lv1 c0] | ❌ | ❌ | ✔️ | completion possible with a few commands
 30800 : Meet Lisa at the temple  | ✔️ | ❓ | ✔️ | 
 30801 : Talk to Lisa  | ✔️ | ❓ | ✔️ | 
-30802 : Enter the temple | ❌ | ❌ | ✔️ | use `/dungeon 1003` to enter lisas dungeon
-30810 : Talk to Lisa  | ⚠️ | ⚠️ | ✔️ | no trial lisa
+30802 : Enter the temple | ❌ [#3](https://github.com/Hartie95/Grasscutter/issues/3) | ❌ | ✔️ | use `/dungeon 1003` to enter lisas dungeon
+30810 : Talk to Lisa  | ⚠️ [#19](https://github.com/Hartie95/Grasscutter/issues/19) | ⚠️ | ✔️ | no trial lisa
 30807 : [CHS] - (test)到教学点1#QUEST_HIDDEN | ✔️ | ✔️ | ✔️ | 
-30812 : [CHS] - (test)到教学点#QUEST_HIDDEN | ❌ | ❌ | ✔️ | electro monuments arent working, so use `/entity 1006 state201` to force open the door
+30812 : [CHS] - (test)到教学点#QUEST_HIDDEN | ❌ [#7](https://github.com/Hartie95/Grasscutter/issues/7) [#5](https://github.com/Hartie95/Grasscutter/issues/5) | ❌ | ✔️ | electro monuments arent working, so use `/entity 1006 state201` to force open the door
 30809 : [CHS] - (test)到教学点3#QUEST_HIDDEN | ✔️ | ✔️ | ✔️ | 
 30808 : [CHS] - (test)到教学点2#QUEST_HIDDEN  | ❌ | ❌ | ✔️ | door wont open and platforms wont move, so use `/tp 531 -7 194` to skip it
 30811 : [CHS] - (test)地城失败#QUEST_HIDDEN (fail dungeon fallback) | ✔️ | ✔️ | ✔️ | 
