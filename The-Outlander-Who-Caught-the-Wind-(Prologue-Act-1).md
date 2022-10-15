@@ -9,74 +9,75 @@ To start/enable quests run `/quests enable` or activate questing in the server s
 
 The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fandom.com/wiki/The_Outlander_Who_Caught_the_Wind) | works<br />(bw-on) | works<br />(bw-off) | logout<br />login<br />works | Problems \ Notes
 -- | -- | -- | -- | --
-**m351 : Wanderer's Trail**<br />[500 CExp, 225 AExp, 975 Mora] | ✔️ | ⚠️ | ⚠️ | completion possible without commands, but with some bugs
+**m351 : Wanderer's Trail**<br />[500 CExp, 225 AExp, 975 Mora] | ✔️ | ⚠️ | ✔️ | completion possible without commands
 35104 : Traveler and Paimon Intro Cutscene | ✔️ | ✔️ | ✔️ |
-35100 : Go to Paimon | ✔️ | ❓ | ⚠️ | If you log out and log back in, Paimon will be shown as at 0,0,0 going to the intended location where paimon should stay still works though
-35107 : #QUEST_HIDDEN | ✔️ | ❓ | ⚠️ | If you log out and log back in, Paimons location will be shown as 0,0,0 following the intended path still works though
-35101 : Follow Paimon | ✔️ | ❓ | ⚠️ | If you logout, you will be reset to quest 35100 and you will not see paimon, progression still works
-35106 : Unlock the Teleport Waypoint | ✔️ | ✔️ | ⚠️ | If you didn't log out, Paimong will move and the quest marker will be in the right position, if not, the quest marker remains at 0,0,0.
-35105 : Go to the foot of the cliff | ✔️ | ❓ | ⚠️ | If not relogging, Paimon will now be with you and move with you.
-35103 : [N/A] 469284815 #QUEST_HIDDEN | ✔️ | ❓ | ⚠️ |
-35102 : Climb to the top of the rock face | ✔️ | ❓ | ⚠️ | Quest 35200 was automatically added to the In Progress list. All quest markers are now gone from the screen.
+35100 : Go to Paimon | ✔️ | ❓ | ✔️ | 
+35107 : #QUEST_HIDDEN | ✔️ | ❓ | ✔️ | 
+35101 : Follow Paimon | ✔️ | ❓ | ✔️ |
+35106 : Unlock the Teleport Waypoint | ✔️ | ✔️ | ✔️ | 
+35105 : Go to the foot of the cliff | ✔️ | ❓ | ✔️ | If not relogging, Paimon will now be with you and move with you.
+35103 : [N/A] 469284815 #QUEST_HIDDEN | ✔️ | ❓ | ✔️ |
+35102 : Climb to the top of the rock face | ✔️ | ❓ | ✔️ | Quest 35200 was automatically added to the In Progress list.
   |   |   |   |  
-**m352 : Bird's Eye View**<br />(Teyvat Archon Quest Prologue: Act 1 - 1)<br />[500 CExp, 225 AExp, 975 Mora] | ✔️ | ❓ | ⚠️ | completion possible without commands, but with some bugs
-35200 : Follow the path | ✔️ | ❓ | ⚠️ | No new quest marker is automatically added. Opening the quest journal and selecting navigate will added it to the screen in the correct location. If relogged, quest marker updated in the correct location. https://i.ibb.co/cw9Qwfm/image.png
-35201 : Go to Paimon  | ✔️ | ❓ | ⚠️ | Paimon will stay with the player. If relogged, Paimons' model will remain at 0,0,0. At 9m from marker which is supposed to start the cutscene where Paimon signals to the Statue of the Seven. TODO check
-35202 : Talk to Paimon | ✔️ | ❓ | ❌ | After logout paimon doesn't respawn, so progression via commands is needed from then on `quest finish 35202`
-35203 : Follow Paimon | ✔️ | ❓ | ❌ |  After logout it resets the user to 35202, which is broken, so a command will be needed `quest finish 35203`
-35204 : Swim to the island in Starfell Lake  | ✔️ | ❓ | ❓ | TODO check logout
-35205 : Bird's Eye View - Statue of The Seven (I) unlocked | ✔️ | ❓ | ❓ | TODO check logout
+**m352 : Bird's Eye View**<br />(Teyvat Archon Quest Prologue: Act 1 - 1)<br />[500 CExp, 225 AExp, 975 Mora] | ✔️ | ❓ | ✔️ | completion possible without commands
+35200 : Follow the path | ✔️ | ❓ | ✔️ | No new quest marker is automatically added. Opening the quest journal and selecting navigate will added it to the screen in the correct location.
+35201 : Go to Paimon  | ✔️ | ❓ | ✔️ | Paimon will stay with the player.
+35202 : Talk to Paimon | ✔️ | ❓ | ✔️ |
+35203 : Follow Paimon | ✔️ | ❓ | ✔️ |  After logout it resets the user to 35202
+35204 : Swim to the island in Starfell Lake  | ✔️ | ❓ | ✔️ |
+35205 : Bird's Eye View - Statue of The Seven (I) unlocked | ✔️ | ❓ | ✔️ | TODO check logout
   |   |   |   |  
-**m353 : Unexpected Power**<br />(Teyvat Archon Quest Prologue: Act 1 - 2)<br />[20 Primo, 575 CExp, 250 AExp, 1100 Mora, 10 Sweet Madame, 10 Teyvat Fried Egg] | ⚠️ | ❓ | ✔️ | completion possible without commands, but with some bugs
+**m353 : Unexpected Power**<br />(Teyvat Archon Quest Prologue: Act 1 - 2)<br />[20 Primo, 575 CExp, 250 AExp, 1100 Mora, 10 Sweet Madame, 10 Teyvat Fried Egg] | ⚠️ | ❓ | ✔️ | completion possible without commands, but slime multiply every time you log out and back in
 35301 : Unexpected Power - Talk to Paimon | ✔️ | ❓ | ✔️ | 
 35312 : Unexpected Power - Exit area rollback failed | ✔️ | ❓ | ✔️ | Player exits area before triggering 35301, you can call add 35312 which will trigger cutscene, but you will have a UI bug
-35302 : Unexpected Power - Unleash Your Elemental Skill | ⚠️ | ❓ | ✔️ | Killing the slime before using the skill and progressing the quest will lock you in the next quest until you logout and in again to respawn the slime or force progression
-35309 : Unexpected Power - Defeat the slimes | ⚠️ | ❓ | ✔️ | If the slime was already killed, a logout and in restores the slime and resets the quest to 35302, or `/quest finish 35309` forces progression
-35303 : Unexpected Power - Hold Elemental Skill | ⚠️ | ❓ | ✔️ | Killing the slime before using the skill and progressing the quest will lock you in the next quest until you logout and in again to respawn the slime or force progression
-35310 : Unexpected Power - Defeat the slimes | ⚠️ | ❓ | ✔️ | If the slime was already killed, a logout and in restores the slime and resets the quest to 35303, or `/quest finish 35310` forces progression
-35304 : Unexpected Power - Use Elemental Burst | ⚠️ | ❓ | ✔️ | Killing the slime before using the skill and progressing the quest will lock you in the next quest until you logout and in again to respawn the slime or force progression
-35311 : Unexpected Power - Defeat the slimes | ⚠️ | ❓ | ✔️ | If the slime was already killed, a logout and in restores the slime and resets the quest to 35304. Forcing progression via `/quest finish 35310` progresses, but keeps the respawn borders active.
+35302 : Unexpected Power - Unleash Your Elemental Skill | ⚠️ | ❓ | ✔️ | 
+35309 : Unexpected Power - Defeat the slimes | ⚠️ | ❓ | ✔️ | 
+35303 : Unexpected Power - Hold Elemental Skill | ⚠️ | ❓ | ✔️ | holding progressbar is missing
+35310 : Unexpected Power - Defeat the slimes | ⚠️ | ❓ | ✔️ | 
+35304 : Unexpected Power - Use Elemental Burst | ⚠️ | ❓ | ✔️ | 
+35311 : Unexpected Power - Defeat the slimes | ⚠️ | ❓ | ✔️ |
   |   |   |   |  
-**m355 : Forest Rendezvous**<br />(Teyvat Archon Quest Prologue: Act 1 - 3)<br />[575 CExp, 250 AExp, 1100 Mora]| ❌ | ❓ | ❓ | natural progression possible with the exception of two needed commands and some bugs
-35501 : Go to Mondstadt | ❌ | ❓ | ❓ | Wait until Dvalin flies over. Use `/quest finish 36101` to progress.
-36100 : #QUEST_HIDDEN | ✔️ | ❓ | ❓ | Cutscene trigger for dvalin flying over the players head
-36101 : #QUEST_HIDDEN | ❌ | ❓ | ❓ | To progress this and 35501 use `/quest finish 36100.` 
-35502 : Advance to the heart of the forest | ✔️ | ❓ | ❓ | Give yourself a Teardrop Crystal using "". Use "/quest finish 35504" to continue to the cutscene. After the cutscene quest 35401 will be automatically added to the quest log and a new quest marker will appear.
-35503 : Talk to Paimon  | ⚠️ | ❓ | ❓ | The Crimson Crystal will not have spawned in the background
-35504 : Investigate what Paimon has found  | ❌ | ❓ | ❓ | Use either `/spawn 100135` to spawn the missing Crimson Crystal and interact with it or use `/give 100135` to directly give you the item to progress
-35505 : Talk to Paimon  | ⚠️ | ❓ | ❓ | The Crimson Crystal is missing in the cutscene
+**m355 : Forest Rendezvous**<br />(Teyvat Archon Quest Prologue: Act 1 - 3)<br />[575 CExp, 250 AExp, 1100 Mora]| ❌ | ❓ | ❌ | natural progression possible with the exception of one to two commands needed and some bugs
+35501 : Go to Mondstadt | ✔️ | ❓ | ✔️ | Wait until Dvalin flies over.
+36100 : #QUEST_HIDDEN | ✔️ | ❓ | ✔️ | Cutscene trigger for dvalin flying over the players head
+36101 : #QUEST_HIDDEN | ✔️ | ❓ | ✔️ | 
+35502 : Advance to the heart of the forest | ✔️ | ❓ | ✔️ |
+35503 : Talk to Paimon  | ⚠️ | ❓ | ⚠️ | The Crimson Crystal will not have spawned in the background
+35504 : Investigate what Paimon has found  | ❌ | ❓ | ⚠️ | Use either `/spawn 100135` to spawn the missing Crimson Crystal and interact with it or use `/give 100135` to directly give you the item to progress
+35505 : Talk to Paimon  | ⚠️ | ❓ | ⚠️ | The Crimson Crystal is missing in the cutscene
   |   |   |   |  
-**m354 : Wind-Riding Knight**<br />(Teyvat Archon Quest Prologue: Act 1 - 4)<br />[625 CExp, 275AExp, 1200 Mora] | ✔️ | ❓ | ❓ | completion possible without commands, but with some bugs
-35401 : Keep heading towards Mondstadt | ✔️ | ❓ | ❓ |  2 new quest markers will appear on screen. Walking towards the closest one will trigger LUA Script error: https://i.ibb.co/ydyDz99/image.png Probably in charge of Ambers chat cutscene. Use "/quest finish 35402" to continue.
-35402 : Talk to the perky girl | ✔️ | ❓ | ❓ | you won't get amber afterwards, you can give her to you by using `/give 10000021 lv1 c0`
-35404 : Use Amber to defeat the airborne slimes | ⚠️ | ❓ | ❓ | The slime will spawn, but you will not get the tipps and you arent locked into place, so its possible to kill the slime as traveler
-35405 : #QUEST_HIDDEN | ✔️ | ❓ | ❓ | wait until the talk is finished
-35403 : Go to the location designated by Amber | ✔️ | ❓ | ❓ |
+**m354 : Wind-Riding Knight**<br />(Teyvat Archon Quest Prologue: Act 1 - 4)<br />[625 CExp, 275AExp, 1200 Mora] | ⚠️ | ❓ | ✔️ | completion possible without commands, but with some bugs
+35401 : Keep heading towards Mondstadt | ✔️ | ❓ | ✔️ | 
+35402 : Talk to the perky girl | ⚠️ | ❓ | ✔️ | you won't get amber afterwards, you can give her to you by using `/give 10000021 lv1 c0`
+35404 : Use Amber to defeat the airborne slimes | ⚠️ | ❓ | ✔️ | The slime will spawn, but you will not get the tipps and you arent locked into place, so its possible to kill the slime as traveler
+35405 : #QUEST_HIDDEN | ✔️ | ❓ | ✔️ | wait until the talk is finished
+35403 : Go to the location designated by Amber | ✔️ | ❓ | ✔️ |
   |   |   |   |  
-**m360 : Going Upon the Breeze**<br />(Teyvat Archon Quest Prologue: Act 1 - 5)<br />[20 Primo, 972 CExp, 275 AExp, 1800 Mora, 8 EnOre, 1 Recurve Bow] | ✔️ | ❓ | ❓ | completion possible without commands, but with some bugs
-36001 : Defeat the nearby hilichurls | ✔️ | ❓ | ✔️ |
-36003 : Clear out the nearby hilichurl camp | ✔️ | ❌ | ✔️ | There are more hillichurls then there should be, if bw script are disabled, changing the chest to open will break the script and hinder progress
-36004 : Talk to Amber  | ✔️ | ❓ | ❓ | 
-36005 : Keep heading towards Mondstadt  | ✔️ | ❓ | ❓ | 
+**m360 : Going Upon the Breeze**<br />(Teyvat Archon Quest Prologue: Act 1 - 5)<br />[20 Primo, 972 CExp, 275 AExp, 1800 Mora, 8 EnOre, 1 Recurve Bow] | ✔️ | ❓ | ⚠️ | completion possible without commands, but with some smaller bugs
+36001 : Defeat the nearby hilichurls | ✔️ | ❓ | ⚠️ | goal location might be wrong after logout. Monsters might multiply after logout
+36003 : Clear out the nearby hilichurl camp | ⚠️ | ❌ | ✔️ | There are more hillichurls then there should be, if bw script are disabled, changing the chest to open will break the script and hinder progress
+36004 : Talk to Amber  | ✔️ | ❓ | ✔️ | 
+36005 : Keep heading towards Mondstadt  | ✔️ | ❓ | ✔️ | 
   |   |   |   |  
-**m356 : City of Freedom**<br />(Teyvat Archon Quest Prologue: Act 1 - 6)<br />[850 CExp, 250 AExp, 1625 Mora, 7 EnOre] | ✔️ | ❓ | ❓ | completion possible without commands, but with some bugs
-35601 : Talk to Amber  | ✔️ | ❓ | ⚠️ | Amber will be at the wrong place if you logout and back in during the talk
+**m356 : City of Freedom**<br />(Teyvat Archon Quest Prologue: Act 1 - 6)<br />[850 CExp, 250 AExp, 1625 Mora, 7 EnOre] | ⚠️ | ❓ | ⚠️ | completion possible, but with some smaller bugs
+35601 : Talk to Amber  | ✔️ | ❓ | ✔️ | 
 35602 : [CHS] - (test)跟随安柏#QUEST_HIDDEN | ⚠️ | ❓ | ⚠️ | softlock during showing of tipps possible
-35603 : Go to the location designated by Amber | ✔️ | ❓ | ⚠️ | 
-35604 : Talk to Amber | ✔️ | ❓ | ⚠️ | 
-35605 : [CHS] - (test)开始飞行教学#QUEST_HIDDEN | ✔️ | ❓ | ⚠️ | The gliding guide works, just follow through until you reach the quest marker location, or TP to the waypoint down below, Amber will be there waiting.
-35606 : Meet Amber at the fountain plaza | ✔️ | ❓ | ⚠️ |
+35603 : Go to the location designated by Amber | ✔️ | ❓ | ✔️ | 
+35604 : Talk to Amber | ✔️ | ❓ | ✔️ | 
+35605 : [CHS] - (test)开始飞行教学#QUEST_HIDDEN | ✔️ | ❓ | ✔️ | 
+35606 : Meet Amber at the fountain plaza | ✔️ | ❓ | ✔️ |
   |   |   |   |  
+**m357 : Dragon Storm**<br />(Teyvat Archon Quest Prologue: Act 1 - 7)<br />[20 Primo, 1250 CExp, 275 AExp, 2400 Mora, 2 FineEnOre] | ❌ | ❓ | ⚠️ | completion only with commands possible ❌
+57213 : Dvalin's Assault #QUEST_HIDDEN | ✔️ | ❓ | ✔️ | Watch the cutscene and then wait to be airborne 
+35722 : Fend off Stormterror | ❌ | ❌ | ✔️ | To progress use `/quest finish 35722`. After being teleported to Dungeon 2004, you will be thrown inmediately into the Dvaling airborne fight. The fight doesn't work, use "/killall" if you want to hear Ventis dialog. 
+35725 : [CHS] - (test)地城内cs#QUEST_HIDDEN  | ❌ | ❌ | ✔️ | use `teleport 2310 249 -772 3 35722` to progress
+35723 : Talk to Amber | ✔️ | ❓ | ✔️ | Finish conversation with Amber and Kaeya, the go the KoF Headquarters
+35724 : Go to the Knights of Favonius Headquarters  | ✔️ | ❓ | ✔️ |  
+  |   |   |   | 
 
 todo | todo | todo | todo |  todo
 -- | -- | -- | -- | --
-Dragon Storm (Teyvat Archon Quest Prologue: Act 1 - 7) |   | Watch the cutscene and then wait to be airborne |   |  
-35721 : Dragon Storm - Dvalin's Assault #QUEST_HIDDEN (This is usually auto triggered when finishing 35606. Only use if it failed to auto start) | 35606 | Use /killall to kill Dvalin |   | If it didn't auto start, use "/quest add 35721" to start Dragon Storm questline. Cutscene will play. Server console error when doing this: https://i.ibb.co/YTbbG3K/image.png
-35722 : Dragon Storm - Fend off Stormterror | 35721 | /quest finish 35722 |   | After being teleported to Dungeon 2004, you will be thrown inmediately into the Dvaling airborne fight. The fight doesn't work, so just use "/killall" this will trigger Ventis dialog.
-35725 : Dragon Storm - [CHS] - (test)地城内cs#QUEST_HIDDEN (Only use to progress from 35722, it will play the cutscene after the first damage phase) | 35722 | /teleport 2310 249 -772 3 to return to the overworld and then /quest finish 35725 to trigger the cutscene |   | No cutscene will play when fending off Dvalin as we are killing it instead of just lowering its health. Use "/quest finish 35722" and then use "/teleport 2310 249 -772 3" to move back to the overworld, follow it with "/quest finish 35725" to trigger the cutscene.
-35723 : Dragon Storm - Talk to Amber | 35725 | Finish conversation with Amber and Kaeya, the go the KoF Headquarters |   | Near the stairs of the KoF Headquarters we get LUA Sciprt error: https://i.ibb.co/yYK4pvm/image.png
-35724 : Dragon Storm - Go to the Knights of Favonius Headquarters | 35723 | /quest finish 35724 | 20 Primo, 1250 CExp, 275 AExp, 2400 Mora, 2 FineEnOre |  
-  |   |   |   |  
+ 
 Knights of Favonius (Teyvat Archon Quest Prologue: Act 1 - 8) |   | /quest add 35801, then walking into KoF Headquarters |   |  
 35800 : Knights of Favonius - #QUEST_HIDDEN (Trigger for the cutscene when entering KoF Headquearters after using 35801) | 35724 | Watch cutscene and then finish the conversation. |   | After entering the KoF Headquarters, LUA Script error: https://i.ibb.co/L1FJxCy/image.png Use "/quest finish 35724" to fix the softlock, doing so trigger another set of errors in the server console: https://i.ibb.co/rvDDWQH/image.png
 35801 : Knights of Favonius - Enter the Knights of Favonius Headquarters | 35800 |   |   | For some reason 358 questline (Knights of Favonius) is stored in MongoDB after 35724 is finished. If you relog the cutscene will auto play with LUA Script error on console: https://i.ibb.co/xDyxGgY/image.png Might want to attempt "/quest add 35800" and see if it works if you don't want to relog.
