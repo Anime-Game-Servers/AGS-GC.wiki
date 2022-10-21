@@ -37,14 +37,14 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 35304 : Unexpected Power - Use Elemental Burst | ⚠️ | ❓ | ✔️ | 
 35311 : Unexpected Power - Defeat the slimes | ⚠️ | ❓ | ✔️ |
   |   |   |   |  
-**m355 : Forest Rendezvous**<br />(Teyvat Archon Quest Prologue: Act 1 - 3)<br />[575 CExp, 250 AExp, 1100 Mora]| ❌ | ❓ | ❌ | natural progression possible with the exception of one to two commands needed and some bugs
+**m355 : Forest Rendezvous**<br />(Teyvat Archon Quest Prologue: Act 1 - 3)<br />[575 CExp, 250 AExp, 1100 Mora]| ✔️ | ❓ | ✔️ | natural progression possible
 35501 : Go to Mondstadt | ✔️ | ❓ | ✔️ | Wait until Dvalin flies over.
 36100 : #QUEST_HIDDEN | ✔️ | ❓ | ✔️ | Cutscene trigger for dvalin flying over the players head
 36101 : #QUEST_HIDDEN | ✔️ | ❓ | ✔️ | 
 35502 : Advance to the heart of the forest | ✔️ | ❓ | ✔️ |
-35503 : Talk to Paimon  | ⚠️ [#14](https://github.com/Hartie95/Grasscutter/issues/14) | ❓ | ⚠️ | The Crimson Crystal will not have spawned in the background
-35504 : Investigate what Paimon has found  | ❌ [#14](https://github.com/Hartie95/Grasscutter/issues/14) | ❓ | ⚠️ | Use either `/spawn 100135` to spawn the missing Crimson Crystal and interact with it or use `/give 100135` to directly give you the item to progress
-35505 : Talk to Paimon  | ⚠️ [#14](https://github.com/Hartie95/Grasscutter/issues/14) | ❓ | ⚠️ | The Crimson Crystal is missing in the cutscene
+35503 : Talk to Paimon  | ✔️ | ❓ | ✔️ |
+35504 : Investigate what Paimon has found  | ✔️ | ❓ | ✔️ |
+35505 : Talk to Paimon  | ✔️ | ❓ | ✔️ |
   |   |   |   |  
 **m354 : Wind-Riding Knight**<br />(Teyvat Archon Quest Prologue: Act 1 - 4)<br />[625 CExp, 275AExp, 1200 Mora] | ⚠️ | ❓ | ✔️ | completion possible without commands, but with some bugs
 35401 : Keep heading towards Mondstadt | ✔️ | ❓ | ✔️ | 
