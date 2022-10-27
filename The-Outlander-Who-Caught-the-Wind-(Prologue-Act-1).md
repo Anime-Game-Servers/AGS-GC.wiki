@@ -68,7 +68,7 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 35606 : Meet Amber at the fountain plaza | ✔️ | ❓ | ✔️ |
   |   |   |   |  
 **m357 : Dragon Storm**<br />(Teyvat Archon Quest Prologue: Act 1 - 7)<br />[20 Primo, 1250 CExp, 275 AExp, 2400 Mora, 2 FineEnOre] | ❌ | ❓ | ✔️ | completion only with commands possible
-57213 : Dvalin's Assault #QUEST_HIDDEN | ✔️ | ❓ | ✔️ | Watch the cutscene and then wait to be airborne 
+35721 : Dvalin's Assault #QUEST_HIDDEN | ✔️ | ❓ | ✔️ | Watch the cutscene and then wait to be airborne 
 35722 : Fend off Stormterror | ❌ [#14](https://github.com/Hartie95/Grasscutter/issues/14) | ❌ | ✔️ | To progress use `/quest finish 35722`. After being teleported to Dungeon 2004, you will be thrown inmediately into the Dvaling airborne fight. The fight doesn't work, use "/killall" if you want to hear Ventis dialog. 
 35725 : [CHS] - (test)地城内cs#QUEST_HIDDEN  | ❌ [#14](https://github.com/Hartie95/Grasscutter/issues/14) | ❌ | ✔️ | use `/teleport 2310 249 -772 3` to progress
 35723 : Talk to Amber | ✔️ | ❓ | ✔️ | Finish conversation with Amber and Kaeya, the go the KoF Headquarters
