@@ -87,7 +87,7 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 30608 : [CHS] - (test)到教学点2#QUEST_HIDDEN (Tutorial on how to aim and fire using Amber)  | ✔️ | ❓ | ✔️ | 
 30609 : [CHS] - (test)到教学点3#QUEST_HIDDEN  | ✔️ | ❓ | ✔️ | 
 30612 : [CHS] - (test)到垂直风场#QUEST_HIDDEN (Tutorial on how to burn stuff with Pyro) | ✔️ | ❓ | ✔️ | 
-30611 : [CHS] - (test)地城失败#QUEST_HIDDEN (Seems to be in case the dungeon is failed) | ❌ [#7](https://github.com/Hartie95/Grasscutter/issues/7) | ❌ | ✔️ | Elemental monuments dont work, so you need to use `tp -144 15 75` to skip the air part. Walk forward and detroy the Dragon's Breath
+30611 : [CHS] - (test)地城失败#QUEST_HIDDEN (Seems to be in case the dungeon is failed) | ❌ [#7](https://github.com/Hartie95/Grasscutter/issues/7) | ❌ | ✔️ | Elemental monuments dont work, so you need to use `/entity 264 state201` to activate it. Walk forward and detroy the Dragon's Breath
 30603 : Explore the temple's depths  | ✔️ | ❓ | ✔️ |
 30610 : Winds of the Past - Talk to Amber | ✔️ | ❓ | ✔️ |
 30604 : Winds of the Past - Leave Domain (Will not show on HUD)| ✔️ | ❓ | ✔️ |
