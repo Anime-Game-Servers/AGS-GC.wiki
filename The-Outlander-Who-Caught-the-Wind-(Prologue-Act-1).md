@@ -67,11 +67,11 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 35605 : [CHS] - (test)开始飞行教学#QUEST_HIDDEN | ✔️ | ❓ | ✔️ | 
 35606 : Meet Amber at the fountain plaza | ✔️ | ❓ | ✔️ |
   |   |   |   |  
-**m357 : Dragon Storm**<br />(Teyvat Archon Quest Prologue: Act 1 - 7)<br />[20 Primo, 1250 CExp, 275 AExp, 2400 Mora, 2 FineEnOre] | ❌ | ❓ | ✔️ | completion only with commands possible
+**m357 : Dragon Storm**<br />(Teyvat Archon Quest Prologue: Act 1 - 7)<br />[20 Primo, 1250 CExp, 275 AExp, 2400 Mora, 2 FineEnOre] | ⚠️ | ❓ | ✔️ | completion possible with smaller bugs
 35721 : Dvalin's Assault #QUEST_HIDDEN | ✔️ | ❓ | ✔️ | Watch the cutscene and then wait to be airborne 
-35722 : Fend off Stormterror | ❌ [#14](https://github.com/Hartie95/Grasscutter/issues/14) | ❌ | ✔️ | After being teleported to Dungeon 2004, you will be thrown inmediately into the Dvaling airborne fight. The fight itself doesn't work yet. <br />To progress use `/entity 1001 hp19`, which will trigger another cutscene.
-35725 : [CHS] - (test)地城内cs#QUEST_HIDDEN  | ❌ [#14](https://github.com/Hartie95/Grasscutter/issues/14) | ❌ | ✔️ | Leave the dungeon or use `/teleport 2310 249 -772 3` to progress
-35723 : Talk to Amber | ✔️ | ❓ | ✔️ | Finish conversation with Amber and Kaeya, the go the KoF Headquarters
+35722 : Fend off Stormterror | ⚠️ | ❌ | ✔️ | Using the movement keys (W,A,S,D) in the Dvalin fight might kick you out of the instance
+35725 : [CHS] - (test)地城内cs#QUEST_HIDDEN  | ✔️ | ❌ | ✔️ | You will return to the main world
+35723 : Talk to Amber | ⚠️ | ❓ | ✔️ | Weather is not stormy. Finish conversation with Amber and Kaeya, the go the KoF Headquarters
 35724 : Go to the Knights of Favonius Headquarters | ✔️ | ❓ | ✔️ |  
   |   |   |   | 
 **m358 : Knights of Favonius**<br />(Teyvat Archon Quest Prologue: Act 1 - 8)<br />[1025 CExp, 225 AExp, 1950 Mora, 43 EnOre] | ✔️ | ❓ | ✔️ | completion possible
