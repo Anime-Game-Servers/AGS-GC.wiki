@@ -69,7 +69,7 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
   |   |   |   |  
 **m357 : Dragon Storm**<br />(Teyvat Archon Quest Prologue: Act 1 - 7)<br />[20 Primo, 1250 CExp, 275 AExp, 2400 Mora, 2 FineEnOre] | ⚠️ | ❓ | ✔️ | completion possible with smaller bugs
 35721 : Dvalin's Assault #QUEST_HIDDEN | ✔️ | ❓ | ✔️ | Watch the cutscene and then wait to be airborne 
-35722 : Fend off Stormterror | ⚠️ | ❌ | ✔️ | Using the movement keys (W,A,S,D) in the Dvalin fight might kick you out of the instance
+35722 : Fend off Stormterror | ⚠️ [#21](https://github.com/Hartie95/Grasscutter/issues/21) | ❌ | ✔️ | Using the movement keys (W,A,S,D) in the Dvalin fight might kick you out of the instance
 35725 : [CHS] - (test)地城内cs#QUEST_HIDDEN  | ✔️ | ❌ | ✔️ | You will return to the main world
 35723 : Talk to Amber | ⚠️ | ❓ | ✔️ | Weather is not stormy. Finish conversation with Amber and Kaeya, the go the KoF Headquarters
 35724 : Go to the Knights of Favonius Headquarters | ✔️ | ❓ | ✔️ |  
