@@ -105,7 +105,7 @@ The Outlander Who Caught the Wind (Prologue Act 1 - https://genshin-impact.fando
 30703 : Explore the temple's depths  | ✔️ | ✔️ | ✔️ | destroy the Dragons Breath
 30715 : Talk to Kaeya | ✔️ | ✔️ | ✔️ | 
 30713 : Kaeya cutscene  | ✔️ | ✔️ | ✔️ | 
-30704 : Leave Domain  | ⚠️ | ⚠️ | ✔️ | no autoleave of the domain
+30704 : Leave Domain  | ✔️ | ✔️ | ✔️ | 
   |   |   |   |  
 **m308 : Sparks Amongst the Pages**<br />(Teyvat Archon Quest Prologue: Act 1 - 9.3)<br />[20 Primo, 1550 CExp, 275 AExp, 3000 Mora, 3 FineEnOre, 1 Otherworldly Story, Lisa lv1 c0] | ❌ | ❌ | ✔️ | completion possible with a few commands
 30800 : Meet Lisa at the temple  | ✔️ | ❓ | ✔️ | 
